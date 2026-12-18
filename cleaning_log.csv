@@ -1,0 +1,9 @@
+Step,What we did,Rows affected
+1,Removed duplicate rows,12
+2,"Fixed spaces and capitals (Visitor_Type, Ticket_Type, Payment_Method)",55
+3,Converted dates to YYYY-MM-DD,60
+4,Removed 'EGP' text and commas from prices and totals,40
+5,Filled missing Unit_Price_EGP from the price list,10
+6,Fixed missing or negative Tickets (Total / Price),15
+7,Fixed missing or wrong Total_EGP (Tickets x Price),20
+8,Set missing Gallery and Payment_Method to 'Unknown',30

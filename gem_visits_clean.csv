@@ -1,0 +1,989 @@
+Visit_ID,Visit_Date,Visitor_Type,Ticket_Type,Tickets,Gallery,Payment_Method,Unit_Price_EGP,Total_EGP
+GEM0001,2026-10-04,Foreign,Adult,4,Tutankhamun Galleries,Card,1570.0,6280.0
+GEM0002,2026-10-19,Foreign,Student/Child,2,Main Galleries,Online,790.0,1580.0
+GEM0003,2026-10-24,Foreign,Adult,3,Tutankhamun Galleries,Online,1570.0,4710.0
+GEM0004,2026-10-15,Foreign,Adult,3,Tutankhamun Galleries,Card,1570.0,4710.0
+GEM0005,2026-10-31,Resident,Student/Child,6,Main Galleries,Card,400.0,2400.0
+GEM0006,2026-10-11,Foreign,Adult,2,Children's Museum,Mobile Wallet,1570.0,3140.0
+GEM0007,2026-10-18,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0008,2026-10-19,Foreign,Adult,2,Hanging Obelisk,Mobile Wallet,1570.0,3140.0
+GEM0009,2026-10-16,Foreign,Adult,2,Children's Museum,Cash,1570.0,3140.0
+GEM0010,2026-10-17,Egyptian,Adult,1,Tutankhamun Galleries,Mobile Wallet,200.0,200.0
+GEM0011,2026-10-28,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0012,2026-10-28,Foreign,Adult,2,Children's Museum,Online,1570.0,3140.0
+GEM0013,2026-10-17,Foreign,Adult,2,Hanging Obelisk,Cash,1570.0,3140.0
+GEM0014,2026-10-16,Foreign,Adult,2,Tutankhamun Galleries,Card,1570.0,3140.0
+GEM0015,2026-10-21,Foreign,Adult,2,Grand Staircase,Online,1570.0,3140.0
+GEM0016,2026-10-09,Foreign,Adult,4,Hanging Obelisk,Cash,1570.0,6280.0
+GEM0017,2026-10-29,Foreign,Adult,5,Tutankhamun Galleries,Mobile Wallet,1570.0,7850.0
+GEM0018,2026-10-25,Foreign,Adult,6,Children's Museum,Online,1570.0,9420.0
+GEM0019,2026-10-16,Egyptian,Adult,2,Tutankhamun Galleries,Mobile Wallet,200.0,400.0
+GEM0020,2026-10-13,Foreign,Adult,1,Main Galleries,Online,1570.0,1570.0
+GEM0021,2026-10-03,Foreign,Adult,3,Hanging Obelisk,Online,1570.0,4710.0
+GEM0022,2026-10-21,Foreign,Adult,2,Main Galleries,Online,1570.0,3140.0
+GEM0023,2026-10-30,Foreign,Adult,1,Tutankhamun Galleries,Cash,1570.0,1570.0
+GEM0024,2026-10-30,Foreign,Adult,1,Main Galleries,Online,1570.0,1570.0
+GEM0025,2026-10-25,Foreign,Adult,2,Hanging Obelisk,Cash,1570.0,3140.0
+GEM0026,2026-10-07,Egyptian,Adult,4,Tutankhamun Galleries,Card,200.0,800.0
+GEM0027,2026-10-11,Foreign,Adult,2,Grand Staircase,Card,1570.0,3140.0
+GEM0028,2026-10-10,Egyptian,Student/Child,3,Hanging Obelisk,Card,100.0,300.0
+GEM0029,2026-10-17,Foreign,Adult,3,Main Galleries,Card,1570.0,4710.0
+GEM0030,2026-10-13,Egyptian,Student/Child,1,Main Galleries,Online,100.0,100.0
+GEM0031,2026-10-15,Foreign,Adult,3,Children's Museum,Card,1570.0,4710.0
+GEM0032,2026-10-17,Foreign,Adult,5,Tutankhamun Galleries,Online,1570.0,7850.0
+GEM0033,2026-10-13,Foreign,Adult,1,Grand Staircase,Card,1570.0,1570.0
+GEM0034,2026-10-09,Foreign,Student/Child,2,Grand Staircase,Card,790.0,1580.0
+GEM0035,2026-10-16,Egyptian,Student/Child,4,Hanging Obelisk,Online,100.0,400.0
+GEM0036,2026-10-08,Resident,Student/Child,3,Grand Staircase,Online,400.0,1200.0
+GEM0037,2026-10-27,Foreign,Student/Child,2,Tutankhamun Galleries,Cash,790.0,1580.0
+GEM0038,2026-10-18,Foreign,Adult,3,Main Galleries,Cash,1570.0,4710.0
+GEM0039,2026-10-07,Egyptian,Adult,3,Tutankhamun Galleries,Card,200.0,600.0
+GEM0040,2026-10-30,Egyptian,Adult,4,Main Galleries,Card,200.0,800.0
+GEM0041,2026-10-20,Foreign,Adult,4,Tutankhamun Galleries,Card,1570.0,6280.0
+GEM0042,2026-10-09,Egyptian,Adult,4,Hanging Obelisk,Cash,200.0,800.0
+GEM0043,2026-10-01,Egyptian,Adult,1,Main Galleries,Cash,200.0,200.0
+GEM0044,2026-10-30,Egyptian,Student/Child,3,Main Galleries,Mobile Wallet,100.0,300.0
+GEM0045,2026-10-30,Egyptian,Adult,2,Children's Museum,Online,200.0,400.0
+GEM0046,2026-10-22,Foreign,Adult,5,Grand Staircase,Online,1570.0,7850.0
+GEM0047,2026-10-11,Foreign,Adult,1,Main Galleries,Card,1570.0,1570.0
+GEM0048,2026-10-30,Foreign,Adult,4,Grand Staircase,Online,1570.0,6280.0
+GEM0049,2026-10-17,Egyptian,Adult,3,Tutankhamun Galleries,Mobile Wallet,200.0,600.0
+GEM0050,2026-10-04,Egyptian,Adult,3,Main Galleries,Card,200.0,600.0
+GEM0051,2026-10-18,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0052,2026-10-04,Foreign,Adult,5,Main Galleries,Card,1570.0,7850.0
+GEM0053,2026-10-09,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0054,2026-10-10,Resident,Adult,4,Main Galleries,Mobile Wallet,790.0,3160.0
+GEM0055,2026-10-30,Foreign,Adult,3,Hanging Obelisk,Card,1570.0,4710.0
+GEM0056,2026-10-21,Egyptian,Student/Child,2,Children's Museum,Mobile Wallet,100.0,200.0
+GEM0057,2026-10-27,Resident,Student/Child,2,Children's Museum,Online,400.0,800.0
+GEM0058,2026-10-08,Foreign,Adult,2,Grand Staircase,Mobile Wallet,1570.0,3140.0
+GEM0059,2026-10-17,Foreign,Student/Child,3,Tutankhamun Galleries,Mobile Wallet,790.0,2370.0
+GEM0060,2026-10-05,Foreign,Student/Child,4,Hanging Obelisk,Mobile Wallet,790.0,3160.0
+GEM0061,2026-10-25,Foreign,Adult,2,Main Galleries,Card,1570.0,3140.0
+GEM0062,2026-10-24,Resident,Adult,2,Hanging Obelisk,Cash,790.0,1580.0
+GEM0063,2026-10-18,Resident,Adult,6,Main Galleries,Mobile Wallet,790.0,4740.0
+GEM0064,2026-10-05,Foreign,Adult,3,Grand Staircase,Card,1570.0,4710.0
+GEM0065,2026-10-02,Foreign,Student/Child,1,Tutankhamun Galleries,Cash,790.0,790.0
+GEM0066,2026-10-11,Resident,Adult,3,Tutankhamun Galleries,Mobile Wallet,790.0,2370.0
+GEM0067,2026-10-16,Foreign,Student/Child,5,Children's Museum,Online,790.0,3950.0
+GEM0068,2026-10-06,Foreign,Adult,2,Tutankhamun Galleries,Online,1570.0,3140.0
+GEM0069,2026-10-17,Foreign,Adult,1,Grand Staircase,Card,1570.0,1570.0
+GEM0070,2026-10-07,Egyptian,Adult,1,Children's Museum,Cash,200.0,200.0
+GEM0071,2026-10-28,Foreign,Adult,3,Main Galleries,Card,1570.0,4710.0
+GEM0072,2026-10-29,Egyptian,Adult,4,Main Galleries,Cash,200.0,800.0
+GEM0073,2026-10-19,Egyptian,Student/Child,1,Grand Staircase,Card,100.0,100.0
+GEM0074,2026-10-24,Egyptian,Adult,2,Grand Staircase,Online,200.0,400.0
+GEM0075,2026-10-23,Foreign,Adult,1,Hanging Obelisk,Card,1570.0,1570.0
+GEM0076,2026-10-22,Egyptian,Student/Child,2,Hanging Obelisk,Unknown,100.0,200.0
+GEM0077,2026-10-05,Foreign,Adult,1,Tutankhamun Galleries,Online,1570.0,1570.0
+GEM0078,2026-10-10,Foreign,Adult,1,Main Galleries,Card,1570.0,1570.0
+GEM0079,2026-10-31,Foreign,Adult,2,Grand Staircase,Cash,1570.0,3140.0
+GEM0080,2026-10-01,Foreign,Adult,2,Main Galleries,Online,1570.0,3140.0
+GEM0081,2026-10-29,Foreign,Student/Child,3,Main Galleries,Card,790.0,2370.0
+GEM0082,2026-10-11,Egyptian,Student/Child,3,Tutankhamun Galleries,Cash,100.0,300.0
+GEM0083,2026-10-08,Egyptian,Adult,2,Hanging Obelisk,Cash,200.0,400.0
+GEM0084,2026-10-28,Egyptian,Adult,2,Tutankhamun Galleries,Online,200.0,400.0
+GEM0085,2026-10-09,Egyptian,Adult,2,Tutankhamun Galleries,Mobile Wallet,200.0,400.0
+GEM0086,2026-10-03,Foreign,Adult,1,Tutankhamun Galleries,Card,1570.0,1570.0
+GEM0087,2026-10-07,Foreign,Adult,1,Grand Staircase,Cash,1570.0,1570.0
+GEM0088,2026-10-23,Foreign,Adult,1,Tutankhamun Galleries,Cash,1570.0,1570.0
+GEM0089,2026-10-06,Foreign,Student/Child,6,Children's Museum,Mobile Wallet,790.0,4740.0
+GEM0090,2026-10-11,Egyptian,Adult,2,Children's Museum,Online,200.0,400.0
+GEM0091,2026-10-02,Foreign,Adult,4,Tutankhamun Galleries,Online,1570.0,6280.0
+GEM0092,2026-10-07,Egyptian,Student/Child,2,Tutankhamun Galleries,Card,100.0,200.0
+GEM0093,2026-10-13,Egyptian,Adult,3,Main Galleries,Online,200.0,600.0
+GEM0094,2026-10-10,Foreign,Adult,2,Main Galleries,Card,1570.0,3140.0
+GEM0095,2026-10-10,Egyptian,Adult,6,Children's Museum,Card,200.0,1200.0
+GEM0096,2026-10-09,Resident,Student/Child,2,Grand Staircase,Card,400.0,800.0
+GEM0097,2026-10-19,Egyptian,Adult,2,Main Galleries,Cash,200.0,400.0
+GEM0098,2026-10-16,Foreign,Adult,4,Grand Staircase,Cash,1570.0,6280.0
+GEM0099,2026-10-27,Egyptian,Student/Child,2,Main Galleries,Cash,100.0,200.0
+GEM0100,2026-10-05,Foreign,Student/Child,3,Tutankhamun Galleries,Online,790.0,2370.0
+GEM0101,2026-10-21,Egyptian,Adult,1,Hanging Obelisk,Online,200.0,200.0
+GEM0102,2026-10-06,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0103,2026-10-02,Egyptian,Adult,3,Grand Staircase,Cash,200.0,600.0
+GEM0104,2026-10-01,Egyptian,Adult,2,Grand Staircase,Mobile Wallet,200.0,400.0
+GEM0105,2026-10-05,Egyptian,Adult,1,Tutankhamun Galleries,Card,200.0,200.0
+GEM0106,2026-10-19,Foreign,Student/Child,2,Hanging Obelisk,Card,790.0,1580.0
+GEM0107,2026-10-06,Foreign,Adult,2,Hanging Obelisk,Card,1570.0,3140.0
+GEM0108,2026-10-08,Resident,Adult,1,Children's Museum,Cash,790.0,790.0
+GEM0109,2026-10-14,Foreign,Adult,6,Main Galleries,Cash,1570.0,9420.0
+GEM0110,2026-10-30,Foreign,Adult,4,Main Galleries,Card,1570.0,6280.0
+GEM0111,2026-10-03,Foreign,Adult,1,Tutankhamun Galleries,Mobile Wallet,1570.0,1570.0
+GEM0112,2026-10-06,Resident,Student/Child,1,Children's Museum,Mobile Wallet,400.0,400.0
+GEM0113,2026-10-29,Foreign,Adult,2,Tutankhamun Galleries,Cash,1570.0,3140.0
+GEM0114,2026-10-28,Foreign,Adult,1,Hanging Obelisk,Cash,1570.0,1570.0
+GEM0115,2026-10-31,Foreign,Adult,3,Children's Museum,Mobile Wallet,1570.0,4710.0
+GEM0116,2026-10-10,Egyptian,Adult,2,Grand Staircase,Online,200.0,400.0
+GEM0117,2026-10-17,Foreign,Adult,2,Tutankhamun Galleries,Cash,1570.0,3140.0
+GEM0118,2026-10-03,Resident,Adult,2,Main Galleries,Cash,790.0,1580.0
+GEM0119,2026-10-15,Foreign,Adult,4,Tutankhamun Galleries,Card,1570.0,6280.0
+GEM0120,2026-10-03,Foreign,Adult,6,Main Galleries,Card,1570.0,9420.0
+GEM0121,2026-10-19,Egyptian,Student/Child,5,Main Galleries,Card,100.0,500.0
+GEM0122,2026-10-15,Egyptian,Student/Child,3,Grand Staircase,Cash,100.0,300.0
+GEM0123,2026-10-27,Foreign,Adult,3,Grand Staircase,Online,1570.0,4710.0
+GEM0124,2026-10-19,Foreign,Adult,1,Children's Museum,Card,1570.0,1570.0
+GEM0125,2026-10-02,Foreign,Adult,2,Main Galleries,Card,1570.0,3140.0
+GEM0126,2026-10-14,Foreign,Adult,3,Main Galleries,Online,1570.0,4710.0
+GEM0127,2026-10-04,Egyptian,Adult,1,Tutankhamun Galleries,Cash,200.0,200.0
+GEM0128,2026-10-04,Egyptian,Student/Child,2,Tutankhamun Galleries,Card,100.0,200.0
+GEM0129,2026-10-09,Foreign,Adult,5,Tutankhamun Galleries,Card,1570.0,7850.0
+GEM0130,2026-10-29,Egyptian,Student/Child,4,Main Galleries,Online,100.0,400.0
+GEM0131,2026-10-17,Egyptian,Student/Child,6,Main Galleries,Online,100.0,600.0
+GEM0132,2026-10-17,Resident,Student/Child,5,Children's Museum,Mobile Wallet,400.0,2000.0
+GEM0133,2026-10-31,Egyptian,Adult,3,Tutankhamun Galleries,Card,200.0,600.0
+GEM0134,2026-10-20,Egyptian,Student/Child,1,Main Galleries,Cash,100.0,100.0
+GEM0135,2026-10-17,Foreign,Adult,2,Tutankhamun Galleries,Card,1570.0,3140.0
+GEM0136,2026-10-17,Foreign,Adult,1,Grand Staircase,Card,1570.0,1570.0
+GEM0137,2026-10-22,Egyptian,Adult,3,Main Galleries,Card,200.0,600.0
+GEM0138,2026-10-09,Foreign,Adult,1,Grand Staircase,Mobile Wallet,1570.0,1570.0
+GEM0139,2026-10-04,Resident,Student/Child,4,Hanging Obelisk,Cash,400.0,1600.0
+GEM0140,2026-10-22,Foreign,Adult,2,Tutankhamun Galleries,Card,1570.0,3140.0
+GEM0141,2026-10-12,Resident,Adult,2,Main Galleries,Cash,790.0,1580.0
+GEM0142,2026-10-11,Foreign,Adult,3,Tutankhamun Galleries,Card,1570.0,4710.0
+GEM0143,2026-10-08,Egyptian,Adult,3,Main Galleries,Card,200.0,600.0
+GEM0144,2026-10-17,Resident,Adult,3,Main Galleries,Cash,790.0,2370.0
+GEM0145,2026-10-08,Foreign,Student/Child,3,Main Galleries,Mobile Wallet,790.0,2370.0
+GEM0146,2026-10-04,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0147,2026-10-14,Egyptian,Adult,3,Tutankhamun Galleries,Cash,200.0,600.0
+GEM0148,2026-10-03,Foreign,Adult,1,Grand Staircase,Card,1570.0,1570.0
+GEM0149,2026-10-24,Foreign,Student/Child,2,Main Galleries,Cash,790.0,1580.0
+GEM0150,2026-10-10,Egyptian,Adult,3,Tutankhamun Galleries,Card,200.0,600.0
+GEM0151,2026-10-22,Foreign,Student/Child,2,Children's Museum,Mobile Wallet,790.0,1580.0
+GEM0152,2026-10-06,Egyptian,Adult,3,Main Galleries,Card,200.0,600.0
+GEM0153,2026-10-20,Egyptian,Adult,6,Main Galleries,Card,200.0,1200.0
+GEM0154,2026-10-29,Egyptian,Adult,1,Main Galleries,Card,200.0,200.0
+GEM0155,2026-10-06,Foreign,Adult,2,Grand Staircase,Cash,1570.0,3140.0
+GEM0156,2026-10-02,Egyptian,Adult,3,Grand Staircase,Card,200.0,600.0
+GEM0157,2026-10-13,Resident,Adult,2,Hanging Obelisk,Online,790.0,1580.0
+GEM0158,2026-10-09,Foreign,Student/Child,2,Hanging Obelisk,Card,790.0,1580.0
+GEM0159,2026-10-13,Egyptian,Adult,2,Main Galleries,Online,200.0,400.0
+GEM0160,2026-10-27,Foreign,Adult,2,Children's Museum,Online,1570.0,3140.0
+GEM0161,2026-10-01,Egyptian,Adult,3,Grand Staircase,Online,200.0,600.0
+GEM0162,2026-10-14,Egyptian,Adult,1,Tutankhamun Galleries,Card,200.0,200.0
+GEM0163,2026-10-04,Foreign,Adult,6,Main Galleries,Cash,1570.0,9420.0
+GEM0164,2026-10-10,Foreign,Adult,1,Grand Staircase,Card,1570.0,1570.0
+GEM0165,2026-10-20,Egyptian,Adult,4,Children's Museum,Cash,200.0,800.0
+GEM0166,2026-10-16,Foreign,Adult,2,Tutankhamun Galleries,Cash,1570.0,3140.0
+GEM0167,2026-10-27,Egyptian,Student/Child,4,Grand Staircase,Online,100.0,400.0
+GEM0168,2026-10-03,Foreign,Adult,6,Grand Staircase,Card,1570.0,9420.0
+GEM0169,2026-10-15,Foreign,Student/Child,2,Grand Staircase,Card,790.0,1580.0
+GEM0170,2026-10-23,Foreign,Adult,2,Tutankhamun Galleries,Online,1570.0,3140.0
+GEM0171,2026-10-19,Foreign,Adult,4,Hanging Obelisk,Mobile Wallet,1570.0,6280.0
+GEM0172,2026-10-12,Foreign,Adult,3,Main Galleries,Mobile Wallet,1570.0,4710.0
+GEM0173,2026-10-10,Foreign,Student/Child,2,Main Galleries,Mobile Wallet,790.0,1580.0
+GEM0174,2026-10-06,Foreign,Adult,3,Main Galleries,Card,1570.0,4710.0
+GEM0175,2026-10-24,Foreign,Adult,5,Main Galleries,Cash,1570.0,7850.0
+GEM0176,2026-10-11,Foreign,Student/Child,2,Children's Museum,Card,790.0,1580.0
+GEM0177,2026-10-29,Foreign,Adult,2,Children's Museum,Mobile Wallet,1570.0,3140.0
+GEM0178,2026-10-21,Foreign,Adult,2,Grand Staircase,Card,1570.0,3140.0
+GEM0179,2026-10-12,Foreign,Adult,3,Main Galleries,Cash,1570.0,4710.0
+GEM0180,2026-10-11,Foreign,Adult,2,Tutankhamun Galleries,Cash,1570.0,3140.0
+GEM0181,2026-10-12,Foreign,Adult,4,Tutankhamun Galleries,Online,1570.0,6280.0
+GEM0182,2026-10-25,Egyptian,Adult,2,Grand Staircase,Online,200.0,400.0
+GEM0183,2026-10-23,Egyptian,Adult,1,Tutankhamun Galleries,Mobile Wallet,200.0,200.0
+GEM0184,2026-10-30,Resident,Adult,1,Main Galleries,Cash,790.0,790.0
+GEM0185,2026-10-20,Egyptian,Adult,2,Tutankhamun Galleries,Online,200.0,400.0
+GEM0186,2026-10-29,Foreign,Adult,3,Main Galleries,Card,1570.0,4710.0
+GEM0187,2026-10-05,Resident,Adult,1,Hanging Obelisk,Card,790.0,790.0
+GEM0188,2026-10-29,Foreign,Student/Child,2,Children's Museum,Cash,790.0,1580.0
+GEM0189,2026-10-05,Foreign,Student/Child,1,Unknown,Card,790.0,790.0
+GEM0190,2026-10-15,Foreign,Student/Child,2,Main Galleries,Online,790.0,1580.0
+GEM0191,2026-10-09,Foreign,Student/Child,2,Tutankhamun Galleries,Mobile Wallet,790.0,1580.0
+GEM0192,2026-10-17,Egyptian,Adult,4,Main Galleries,Card,200.0,800.0
+GEM0193,2026-10-03,Foreign,Adult,2,Tutankhamun Galleries,Online,1570.0,3140.0
+GEM0194,2026-10-12,Foreign,Adult,2,Grand Staircase,Card,1570.0,3140.0
+GEM0195,2026-10-17,Egyptian,Adult,3,Grand Staircase,Card,200.0,600.0
+GEM0196,2026-10-25,Egyptian,Adult,3,Main Galleries,Card,200.0,600.0
+GEM0197,2026-10-19,Foreign,Adult,4,Children's Museum,Cash,1570.0,6280.0
+GEM0198,2026-10-29,Foreign,Adult,2,Children's Museum,Cash,1570.0,3140.0
+GEM0199,2026-10-31,Egyptian,Student/Child,3,Grand Staircase,Online,100.0,300.0
+GEM0200,2026-10-29,Egyptian,Adult,4,Children's Museum,Mobile Wallet,200.0,800.0
+GEM0201,2026-10-07,Egyptian,Student/Child,4,Tutankhamun Galleries,Card,100.0,400.0
+GEM0202,2026-10-10,Resident,Adult,4,Children's Museum,Card,790.0,3160.0
+GEM0203,2026-10-14,Foreign,Adult,5,Tutankhamun Galleries,Online,1570.0,7850.0
+GEM0204,2026-10-07,Foreign,Adult,2,Children's Museum,Online,1570.0,3140.0
+GEM0205,2026-10-22,Foreign,Adult,1,Hanging Obelisk,Cash,1570.0,1570.0
+GEM0206,2026-10-16,Foreign,Adult,1,Main Galleries,Online,1570.0,1570.0
+GEM0207,2026-10-07,Resident,Adult,2,Hanging Obelisk,Cash,790.0,1580.0
+GEM0208,2026-10-24,Foreign,Student/Child,4,Grand Staircase,Online,790.0,3160.0
+GEM0209,2026-10-02,Foreign,Adult,4,Grand Staircase,Card,1570.0,6280.0
+GEM0210,2026-10-29,Foreign,Student/Child,2,Tutankhamun Galleries,Card,790.0,1580.0
+GEM0211,2026-10-07,Resident,Adult,3,Tutankhamun Galleries,Mobile Wallet,790.0,2370.0
+GEM0212,2026-10-17,Egyptian,Adult,4,Main Galleries,Online,200.0,800.0
+GEM0213,2026-10-23,Egyptian,Adult,2,Grand Staircase,Cash,200.0,400.0
+GEM0214,2026-10-14,Egyptian,Adult,2,Tutankhamun Galleries,Cash,200.0,400.0
+GEM0215,2026-10-19,Foreign,Student/Child,2,Grand Staircase,Mobile Wallet,790.0,1580.0
+GEM0216,2026-10-23,Foreign,Student/Child,2,Tutankhamun Galleries,Card,790.0,1580.0
+GEM0217,2026-10-09,Egyptian,Adult,3,Tutankhamun Galleries,Card,200.0,600.0
+GEM0218,2026-10-13,Foreign,Adult,2,Children's Museum,Online,1570.0,3140.0
+GEM0219,2026-10-09,Egyptian,Adult,4,Hanging Obelisk,Card,200.0,800.0
+GEM0220,2026-10-26,Foreign,Student/Child,2,Main Galleries,Cash,790.0,1580.0
+GEM0221,2026-10-04,Foreign,Adult,1,Children's Museum,Card,1570.0,1570.0
+GEM0222,2026-10-10,Foreign,Adult,2,Main Galleries,Card,1570.0,3140.0
+GEM0223,2026-10-22,Foreign,Adult,2,Grand Staircase,Cash,1570.0,3140.0
+GEM0224,2026-10-17,Foreign,Adult,4,Tutankhamun Galleries,Online,1570.0,6280.0
+GEM0225,2026-10-13,Egyptian,Student/Child,3,Unknown,Cash,100.0,300.0
+GEM0226,2026-10-01,Foreign,Adult,4,Children's Museum,Card,1570.0,6280.0
+GEM0227,2026-10-10,Egyptian,Adult,1,Tutankhamun Galleries,Online,200.0,200.0
+GEM0228,2026-10-14,Egyptian,Student/Child,3,Grand Staircase,Online,100.0,300.0
+GEM0229,2026-10-02,Foreign,Adult,2,Children's Museum,Cash,1570.0,3140.0
+GEM0230,2026-10-22,Foreign,Adult,2,Main Galleries,Online,1570.0,3140.0
+GEM0231,2026-10-29,Egyptian,Adult,1,Tutankhamun Galleries,Card,200.0,200.0
+GEM0232,2026-10-16,Resident,Adult,2,Main Galleries,Card,790.0,1580.0
+GEM0233,2026-10-01,Egyptian,Adult,2,Tutankhamun Galleries,Cash,200.0,400.0
+GEM0234,2026-10-03,Foreign,Adult,3,Children's Museum,Card,1570.0,4710.0
+GEM0235,2026-10-31,Foreign,Adult,3,Hanging Obelisk,Online,1570.0,4710.0
+GEM0236,2026-10-27,Foreign,Adult,2,Grand Staircase,Mobile Wallet,1570.0,3140.0
+GEM0237,2026-10-19,Foreign,Adult,4,Tutankhamun Galleries,Online,1570.0,6280.0
+GEM0238,2026-10-06,Foreign,Student/Child,6,Unknown,Card,790.0,4740.0
+GEM0239,2026-10-14,Egyptian,Student/Child,1,Main Galleries,Online,100.0,100.0
+GEM0240,2026-10-19,Foreign,Student/Child,5,Main Galleries,Cash,790.0,3950.0
+GEM0241,2026-10-11,Egyptian,Student/Child,1,Grand Staircase,Online,100.0,100.0
+GEM0242,2026-10-26,Egyptian,Adult,4,Main Galleries,Online,200.0,800.0
+GEM0243,2026-10-26,Foreign,Adult,2,Tutankhamun Galleries,Card,1570.0,3140.0
+GEM0244,2026-10-15,Resident,Adult,3,Tutankhamun Galleries,Card,790.0,2370.0
+GEM0245,2026-10-26,Foreign,Adult,4,Main Galleries,Card,1570.0,6280.0
+GEM0246,2026-10-01,Foreign,Adult,6,Tutankhamun Galleries,Mobile Wallet,1570.0,9420.0
+GEM0247,2026-10-23,Egyptian,Adult,1,Tutankhamun Galleries,Mobile Wallet,200.0,200.0
+GEM0248,2026-10-05,Egyptian,Adult,2,Children's Museum,Online,200.0,400.0
+GEM0249,2026-10-22,Foreign,Adult,1,Tutankhamun Galleries,Online,1570.0,1570.0
+GEM0250,2026-10-04,Resident,Adult,3,Tutankhamun Galleries,Card,790.0,2370.0
+GEM0251,2026-10-04,Foreign,Adult,1,Tutankhamun Galleries,Mobile Wallet,1570.0,1570.0
+GEM0252,2026-10-11,Egyptian,Adult,4,Grand Staircase,Online,200.0,800.0
+GEM0253,2026-10-31,Foreign,Student/Child,4,Children's Museum,Card,790.0,3160.0
+GEM0254,2026-10-02,Foreign,Adult,4,Grand Staircase,Card,1570.0,6280.0
+GEM0255,2026-10-03,Foreign,Adult,1,Tutankhamun Galleries,Card,1570.0,1570.0
+GEM0256,2026-10-07,Foreign,Student/Child,3,Main Galleries,Card,790.0,2370.0
+GEM0257,2026-10-09,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0258,2026-10-02,Foreign,Adult,1,Main Galleries,Online,1570.0,1570.0
+GEM0259,2026-10-02,Egyptian,Student/Child,2,Tutankhamun Galleries,Mobile Wallet,100.0,200.0
+GEM0260,2026-10-28,Foreign,Student/Child,1,Hanging Obelisk,Online,790.0,790.0
+GEM0261,2026-10-08,Foreign,Adult,2,Grand Staircase,Cash,1570.0,3140.0
+GEM0262,2026-10-18,Foreign,Adult,4,Grand Staircase,Card,1570.0,6280.0
+GEM0263,2026-10-12,Egyptian,Student/Child,5,Tutankhamun Galleries,Card,100.0,500.0
+GEM0264,2026-10-05,Egyptian,Adult,2,Main Galleries,Card,200.0,400.0
+GEM0265,2026-10-17,Egyptian,Adult,4,Hanging Obelisk,Online,200.0,800.0
+GEM0266,2026-10-09,Foreign,Student/Child,1,Tutankhamun Galleries,Cash,790.0,790.0
+GEM0267,2026-10-23,Egyptian,Adult,4,Main Galleries,Online,200.0,800.0
+GEM0268,2026-10-04,Egyptian,Adult,4,Main Galleries,Mobile Wallet,200.0,800.0
+GEM0269,2026-10-12,Foreign,Student/Child,4,Grand Staircase,Card,790.0,3160.0
+GEM0270,2026-10-09,Egyptian,Adult,1,Hanging Obelisk,Cash,200.0,200.0
+GEM0271,2026-10-10,Foreign,Adult,4,Grand Staircase,Online,1570.0,6280.0
+GEM0272,2026-10-03,Foreign,Adult,4,Main Galleries,Cash,1570.0,6280.0
+GEM0273,2026-10-09,Foreign,Adult,1,Hanging Obelisk,Online,1570.0,1570.0
+GEM0274,2026-10-15,Egyptian,Adult,3,Main Galleries,Card,200.0,600.0
+GEM0275,2026-10-09,Egyptian,Student/Child,1,Grand Staircase,Card,100.0,100.0
+GEM0276,2026-10-09,Egyptian,Adult,2,Hanging Obelisk,Mobile Wallet,200.0,400.0
+GEM0277,2026-10-06,Foreign,Adult,1,Main Galleries,Online,1570.0,1570.0
+GEM0278,2026-10-13,Egyptian,Adult,3,Hanging Obelisk,Card,200.0,600.0
+GEM0279,2026-10-08,Egyptian,Adult,2,Hanging Obelisk,Online,200.0,400.0
+GEM0280,2026-10-26,Egyptian,Adult,1,Grand Staircase,Cash,200.0,200.0
+GEM0281,2026-10-30,Egyptian,Adult,2,Tutankhamun Galleries,Cash,200.0,400.0
+GEM0282,2026-10-06,Foreign,Student/Child,3,Tutankhamun Galleries,Unknown,790.0,2370.0
+GEM0283,2026-10-18,Foreign,Adult,3,Tutankhamun Galleries,Online,1570.0,4710.0
+GEM0284,2026-10-23,Foreign,Adult,1,Main Galleries,Cash,1570.0,1570.0
+GEM0285,2026-10-16,Foreign,Adult,4,Hanging Obelisk,Card,1570.0,6280.0
+GEM0286,2026-10-01,Foreign,Student/Child,3,Hanging Obelisk,Online,790.0,2370.0
+GEM0287,2026-10-05,Foreign,Adult,1,Grand Staircase,Card,1570.0,1570.0
+GEM0288,2026-10-23,Foreign,Student/Child,2,Tutankhamun Galleries,Card,790.0,1580.0
+GEM0289,2026-10-15,Foreign,Adult,4,Tutankhamun Galleries,Card,1570.0,6280.0
+GEM0290,2026-10-07,Foreign,Adult,2,Main Galleries,Card,1570.0,3140.0
+GEM0291,2026-10-03,Egyptian,Student/Child,4,Hanging Obelisk,Card,100.0,400.0
+GEM0292,2026-10-14,Foreign,Student/Child,2,Tutankhamun Galleries,Card,790.0,1580.0
+GEM0293,2026-10-06,Foreign,Adult,1,Tutankhamun Galleries,Card,1570.0,1570.0
+GEM0294,2026-10-04,Foreign,Adult,2,Main Galleries,Online,1570.0,3140.0
+GEM0295,2026-10-06,Foreign,Adult,1,Hanging Obelisk,Card,1570.0,1570.0
+GEM0296,2026-10-18,Foreign,Adult,2,Tutankhamun Galleries,Online,1570.0,3140.0
+GEM0297,2026-10-04,Foreign,Adult,1,Tutankhamun Galleries,Cash,1570.0,1570.0
+GEM0298,2026-10-06,Egyptian,Adult,3,Tutankhamun Galleries,Card,200.0,600.0
+GEM0299,2026-10-22,Egyptian,Adult,2,Hanging Obelisk,Mobile Wallet,200.0,400.0
+GEM0300,2026-10-29,Egyptian,Adult,4,Tutankhamun Galleries,Card,200.0,800.0
+GEM0301,2026-10-30,Egyptian,Adult,5,Grand Staircase,Card,200.0,1000.0
+GEM0302,2026-10-20,Egyptian,Adult,5,Tutankhamun Galleries,Mobile Wallet,200.0,1000.0
+GEM0303,2026-10-23,Egyptian,Student/Child,2,Children's Museum,Card,100.0,200.0
+GEM0304,2026-10-25,Egyptian,Student/Child,2,Tutankhamun Galleries,Mobile Wallet,100.0,200.0
+GEM0305,2026-10-18,Foreign,Student/Child,2,Children's Museum,Mobile Wallet,790.0,1580.0
+GEM0306,2026-10-26,Foreign,Student/Child,2,Children's Museum,Card,790.0,1580.0
+GEM0307,2026-10-02,Foreign,Student/Child,4,Main Galleries,Online,790.0,3160.0
+GEM0308,2026-10-30,Egyptian,Adult,1,Grand Staircase,Cash,200.0,200.0
+GEM0309,2026-10-24,Egyptian,Adult,1,Tutankhamun Galleries,Mobile Wallet,200.0,200.0
+GEM0310,2026-10-11,Foreign,Adult,4,Main Galleries,Online,1570.0,6280.0
+GEM0311,2026-10-30,Foreign,Adult,2,Hanging Obelisk,Mobile Wallet,1570.0,3140.0
+GEM0312,2026-10-09,Foreign,Adult,1,Tutankhamun Galleries,Card,1570.0,1570.0
+GEM0313,2026-10-20,Egyptian,Adult,3,Grand Staircase,Card,200.0,600.0
+GEM0314,2026-10-31,Foreign,Adult,5,Tutankhamun Galleries,Cash,1570.0,7850.0
+GEM0315,2026-10-09,Foreign,Adult,3,Children's Museum,Cash,1570.0,4710.0
+GEM0316,2026-10-23,Egyptian,Adult,2,Grand Staircase,Unknown,200.0,400.0
+GEM0317,2026-10-05,Egyptian,Adult,2,Hanging Obelisk,Card,200.0,400.0
+GEM0318,2026-10-17,Resident,Adult,2,Main Galleries,Card,790.0,1580.0
+GEM0319,2026-10-07,Foreign,Adult,2,Main Galleries,Card,1570.0,3140.0
+GEM0320,2026-10-21,Foreign,Adult,1,Grand Staircase,Card,1570.0,1570.0
+GEM0321,2026-10-03,Foreign,Student/Child,5,Tutankhamun Galleries,Card,790.0,3950.0
+GEM0322,2026-10-09,Foreign,Adult,3,Hanging Obelisk,Cash,1570.0,4710.0
+GEM0323,2026-10-13,Foreign,Adult,2,Hanging Obelisk,Mobile Wallet,1570.0,3140.0
+GEM0324,2026-10-03,Foreign,Adult,4,Main Galleries,Mobile Wallet,1570.0,6280.0
+GEM0325,2026-10-02,Foreign,Adult,3,Grand Staircase,Card,1570.0,4710.0
+GEM0326,2026-10-31,Egyptian,Adult,4,Grand Staircase,Card,200.0,800.0
+GEM0327,2026-10-13,Foreign,Adult,3,Children's Museum,Card,1570.0,4710.0
+GEM0328,2026-10-14,Egyptian,Adult,6,Tutankhamun Galleries,Card,200.0,1200.0
+GEM0329,2026-10-10,Egyptian,Adult,6,Children's Museum,Card,200.0,1200.0
+GEM0330,2026-10-27,Foreign,Adult,6,Hanging Obelisk,Card,1570.0,9420.0
+GEM0331,2026-10-05,Egyptian,Adult,4,Hanging Obelisk,Cash,200.0,800.0
+GEM0332,2026-10-02,Foreign,Adult,2,Tutankhamun Galleries,Cash,1570.0,3140.0
+GEM0333,2026-10-31,Foreign,Adult,3,Main Galleries,Online,1570.0,4710.0
+GEM0334,2026-10-11,Foreign,Adult,1,Grand Staircase,Online,1570.0,1570.0
+GEM0335,2026-10-10,Foreign,Student/Child,3,Main Galleries,Mobile Wallet,790.0,2370.0
+GEM0336,2026-10-23,Foreign,Adult,1,Main Galleries,Cash,1570.0,1570.0
+GEM0337,2026-10-11,Egyptian,Student/Child,2,Grand Staircase,Cash,100.0,200.0
+GEM0338,2026-10-02,Foreign,Adult,5,Grand Staircase,Card,1570.0,7850.0
+GEM0339,2026-10-26,Egyptian,Adult,1,Tutankhamun Galleries,Card,200.0,200.0
+GEM0340,2026-10-02,Foreign,Adult,1,Main Galleries,Cash,1570.0,1570.0
+GEM0341,2026-10-16,Foreign,Student/Child,2,Grand Staircase,Cash,790.0,1580.0
+GEM0342,2026-10-03,Egyptian,Student/Child,2,Children's Museum,Card,100.0,200.0
+GEM0343,2026-10-19,Foreign,Student/Child,1,Grand Staircase,Online,790.0,790.0
+GEM0344,2026-10-28,Egyptian,Student/Child,6,Tutankhamun Galleries,Card,100.0,600.0
+GEM0345,2026-10-04,Egyptian,Adult,3,Grand Staircase,Cash,200.0,600.0
+GEM0346,2026-10-16,Foreign,Adult,2,Tutankhamun Galleries,Online,1570.0,3140.0
+GEM0347,2026-10-07,Egyptian,Adult,4,Grand Staircase,Online,200.0,800.0
+GEM0348,2026-10-30,Foreign,Student/Child,2,Tutankhamun Galleries,Card,790.0,1580.0
+GEM0349,2026-10-15,Egyptian,Student/Child,1,Tutankhamun Galleries,Card,100.0,100.0
+GEM0350,2026-10-25,Egyptian,Adult,2,Children's Museum,Online,200.0,400.0
+GEM0351,2026-10-26,Resident,Student/Child,1,Main Galleries,Online,400.0,400.0
+GEM0352,2026-10-16,Foreign,Student/Child,1,Tutankhamun Galleries,Mobile Wallet,790.0,790.0
+GEM0353,2026-10-11,Foreign,Student/Child,5,Tutankhamun Galleries,Unknown,790.0,3950.0
+GEM0354,2026-10-30,Egyptian,Adult,3,Tutankhamun Galleries,Card,200.0,600.0
+GEM0355,2026-10-22,Egyptian,Student/Child,3,Main Galleries,Card,100.0,300.0
+GEM0356,2026-10-28,Egyptian,Adult,4,Main Galleries,Card,200.0,800.0
+GEM0357,2026-10-29,Foreign,Student/Child,2,Grand Staircase,Online,790.0,1580.0
+GEM0358,2026-10-20,Egyptian,Adult,1,Children's Museum,Card,200.0,200.0
+GEM0359,2026-10-17,Foreign,Adult,3,Grand Staircase,Card,1570.0,4710.0
+GEM0360,2026-10-03,Foreign,Adult,1,Children's Museum,Mobile Wallet,1570.0,1570.0
+GEM0361,2026-10-15,Egyptian,Adult,4,Children's Museum,Unknown,200.0,800.0
+GEM0362,2026-10-06,Egyptian,Student/Child,2,Main Galleries,Card,100.0,200.0
+GEM0363,2026-10-30,Egyptian,Adult,2,Main Galleries,Card,200.0,400.0
+GEM0364,2026-10-19,Egyptian,Adult,4,Tutankhamun Galleries,Online,200.0,800.0
+GEM0365,2026-10-11,Foreign,Adult,1,Grand Staircase,Online,1570.0,1570.0
+GEM0366,2026-10-04,Foreign,Adult,2,Grand Staircase,Cash,1570.0,3140.0
+GEM0367,2026-10-08,Egyptian,Adult,2,Grand Staircase,Mobile Wallet,200.0,400.0
+GEM0368,2026-10-29,Egyptian,Student/Child,3,Grand Staircase,Mobile Wallet,100.0,300.0
+GEM0369,2026-10-23,Foreign,Adult,5,Main Galleries,Cash,1570.0,7850.0
+GEM0370,2026-10-24,Egyptian,Adult,3,Main Galleries,Cash,200.0,600.0
+GEM0371,2026-10-01,Egyptian,Adult,4,Grand Staircase,Card,200.0,800.0
+GEM0372,2026-10-16,Foreign,Adult,3,Tutankhamun Galleries,Mobile Wallet,1570.0,4710.0
+GEM0373,2026-10-21,Egyptian,Adult,3,Grand Staircase,Card,200.0,600.0
+GEM0374,2026-10-08,Foreign,Student/Child,3,Hanging Obelisk,Cash,790.0,2370.0
+GEM0375,2026-10-22,Foreign,Adult,2,Tutankhamun Galleries,Card,1570.0,3140.0
+GEM0376,2026-10-02,Egyptian,Adult,2,Tutankhamun Galleries,Card,200.0,400.0
+GEM0377,2026-10-09,Egyptian,Adult,2,Main Galleries,Online,200.0,400.0
+GEM0378,2026-10-09,Egyptian,Adult,3,Grand Staircase,Cash,200.0,600.0
+GEM0379,2026-10-09,Foreign,Adult,5,Tutankhamun Galleries,Unknown,1570.0,7850.0
+GEM0380,2026-10-29,Egyptian,Adult,2,Grand Staircase,Online,200.0,400.0
+GEM0381,2026-10-21,Foreign,Student/Child,1,Main Galleries,Online,790.0,790.0
+GEM0382,2026-10-03,Resident,Adult,2,Main Galleries,Card,790.0,1580.0
+GEM0383,2026-10-07,Egyptian,Adult,1,Children's Museum,Cash,200.0,200.0
+GEM0384,2026-10-19,Egyptian,Adult,2,Tutankhamun Galleries,Online,200.0,400.0
+GEM0385,2026-10-13,Egyptian,Adult,4,Children's Museum,Card,200.0,800.0
+GEM0386,2026-10-09,Foreign,Adult,2,Grand Staircase,Cash,1570.0,3140.0
+GEM0387,2026-10-21,Resident,Adult,2,Grand Staircase,Card,790.0,1580.0
+GEM0388,2026-10-29,Foreign,Adult,2,Main Galleries,Cash,1570.0,3140.0
+GEM0389,2026-10-23,Egyptian,Adult,2,Children's Museum,Card,200.0,400.0
+GEM0390,2026-10-24,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0391,2026-10-20,Foreign,Student/Child,4,Grand Staircase,Mobile Wallet,790.0,3160.0
+GEM0392,2026-10-22,Egyptian,Student/Child,4,Tutankhamun Galleries,Card,100.0,400.0
+GEM0393,2026-10-30,Egyptian,Adult,4,Tutankhamun Galleries,Cash,200.0,800.0
+GEM0394,2026-10-06,Egyptian,Adult,3,Children's Museum,Card,200.0,600.0
+GEM0395,2026-10-04,Egyptian,Adult,3,Grand Staircase,Cash,200.0,600.0
+GEM0396,2026-10-23,Egyptian,Adult,3,Children's Museum,Mobile Wallet,200.0,600.0
+GEM0397,2026-10-03,Egyptian,Student/Child,2,Hanging Obelisk,Online,100.0,200.0
+GEM0398,2026-10-30,Foreign,Adult,3,Main Galleries,Mobile Wallet,1570.0,4710.0
+GEM0399,2026-10-10,Foreign,Student/Child,1,Grand Staircase,Card,790.0,790.0
+GEM0400,2026-10-30,Egyptian,Adult,1,Grand Staircase,Card,200.0,200.0
+GEM0401,2026-10-19,Egyptian,Adult,2,Children's Museum,Mobile Wallet,200.0,400.0
+GEM0402,2026-10-03,Egyptian,Adult,4,Tutankhamun Galleries,Card,200.0,800.0
+GEM0403,2026-10-18,Egyptian,Adult,2,Children's Museum,Mobile Wallet,200.0,400.0
+GEM0404,2026-10-19,Foreign,Student/Child,2,Main Galleries,Online,790.0,1580.0
+GEM0405,2026-10-15,Foreign,Student/Child,1,Grand Staircase,Mobile Wallet,790.0,790.0
+GEM0406,2026-10-01,Egyptian,Adult,4,Grand Staircase,Online,200.0,800.0
+GEM0407,2026-10-30,Egyptian,Student/Child,1,Hanging Obelisk,Mobile Wallet,100.0,100.0
+GEM0408,2026-10-30,Resident,Adult,3,Children's Museum,Online,790.0,2370.0
+GEM0409,2026-10-28,Egyptian,Student/Child,2,Tutankhamun Galleries,Cash,100.0,200.0
+GEM0410,2026-10-16,Resident,Adult,2,Tutankhamun Galleries,Card,790.0,1580.0
+GEM0411,2026-10-19,Egyptian,Adult,2,Children's Museum,Online,200.0,400.0
+GEM0412,2026-10-26,Foreign,Adult,1,Children's Museum,Cash,1570.0,1570.0
+GEM0413,2026-10-18,Foreign,Adult,2,Unknown,Card,1570.0,3140.0
+GEM0414,2026-10-13,Egyptian,Adult,1,Grand Staircase,Mobile Wallet,200.0,200.0
+GEM0415,2026-10-15,Foreign,Adult,2,Main Galleries,Cash,1570.0,3140.0
+GEM0416,2026-10-27,Foreign,Adult,4,Children's Museum,Card,1570.0,6280.0
+GEM0417,2026-10-10,Egyptian,Student/Child,2,Tutankhamun Galleries,Card,100.0,200.0
+GEM0418,2026-10-08,Egyptian,Student/Child,3,Grand Staircase,Card,100.0,300.0
+GEM0419,2026-10-07,Egyptian,Adult,2,Hanging Obelisk,Cash,200.0,400.0
+GEM0420,2026-10-17,Foreign,Student/Child,2,Children's Museum,Card,790.0,1580.0
+GEM0421,2026-10-23,Foreign,Adult,5,Tutankhamun Galleries,Card,1570.0,7850.0
+GEM0422,2026-10-08,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0423,2026-10-02,Egyptian,Student/Child,3,Hanging Obelisk,Online,100.0,300.0
+GEM0424,2026-10-23,Resident,Adult,2,Main Galleries,Cash,790.0,1580.0
+GEM0425,2026-10-02,Egyptian,Adult,1,Children's Museum,Card,200.0,200.0
+GEM0426,2026-10-19,Foreign,Adult,2,Tutankhamun Galleries,Online,1570.0,3140.0
+GEM0427,2026-10-28,Foreign,Adult,2,Hanging Obelisk,Card,1570.0,3140.0
+GEM0428,2026-10-26,Foreign,Adult,3,Hanging Obelisk,Card,1570.0,4710.0
+GEM0429,2026-10-09,Foreign,Adult,5,Tutankhamun Galleries,Card,1570.0,7850.0
+GEM0430,2026-10-18,Egyptian,Student/Child,4,Tutankhamun Galleries,Card,100.0,400.0
+GEM0431,2026-10-27,Egyptian,Adult,1,Tutankhamun Galleries,Mobile Wallet,200.0,200.0
+GEM0432,2026-10-22,Egyptian,Adult,1,Tutankhamun Galleries,Card,200.0,200.0
+GEM0433,2026-10-11,Foreign,Student/Child,2,Tutankhamun Galleries,Card,790.0,1580.0
+GEM0434,2026-10-31,Egyptian,Adult,4,Tutankhamun Galleries,Cash,200.0,800.0
+GEM0435,2026-10-14,Egyptian,Student/Child,2,Main Galleries,Card,100.0,200.0
+GEM0436,2026-10-03,Foreign,Adult,1,Main Galleries,Mobile Wallet,1570.0,1570.0
+GEM0437,2026-10-21,Foreign,Adult,2,Hanging Obelisk,Card,1570.0,3140.0
+GEM0438,2026-10-21,Foreign,Adult,3,Grand Staircase,Card,1570.0,4710.0
+GEM0439,2026-10-25,Foreign,Adult,3,Main Galleries,Card,1570.0,4710.0
+GEM0440,2026-10-31,Egyptian,Adult,3,Children's Museum,Card,200.0,600.0
+GEM0441,2026-10-31,Foreign,Adult,4,Grand Staircase,Cash,1570.0,6280.0
+GEM0442,2026-10-15,Egyptian,Student/Child,2,Hanging Obelisk,Online,100.0,200.0
+GEM0443,2026-10-25,Foreign,Student/Child,4,Main Galleries,Online,790.0,3160.0
+GEM0444,2026-10-04,Foreign,Adult,1,Main Galleries,Card,1570.0,1570.0
+GEM0445,2026-10-05,Egyptian,Adult,4,Hanging Obelisk,Cash,200.0,800.0
+GEM0446,2026-10-16,Egyptian,Adult,2,Tutankhamun Galleries,Card,200.0,400.0
+GEM0447,2026-10-13,Egyptian,Student/Child,4,Tutankhamun Galleries,Online,100.0,400.0
+GEM0448,2026-10-22,Resident,Adult,4,Children's Museum,Cash,790.0,3160.0
+GEM0449,2026-10-09,Egyptian,Adult,3,Tutankhamun Galleries,Card,200.0,600.0
+GEM0450,2026-10-11,Egyptian,Student/Child,2,Tutankhamun Galleries,Cash,100.0,200.0
+GEM0451,2026-10-24,Foreign,Student/Child,2,Main Galleries,Cash,790.0,1580.0
+GEM0452,2026-10-30,Egyptian,Adult,1,Tutankhamun Galleries,Card,200.0,200.0
+GEM0453,2026-10-26,Foreign,Adult,4,Main Galleries,Card,1570.0,6280.0
+GEM0454,2026-10-28,Foreign,Student/Child,2,Main Galleries,Card,790.0,1580.0
+GEM0455,2026-10-17,Egyptian,Student/Child,2,Main Galleries,Card,100.0,200.0
+GEM0456,2026-10-03,Foreign,Adult,1,Tutankhamun Galleries,Mobile Wallet,1570.0,1570.0
+GEM0457,2026-10-13,Egyptian,Adult,2,Tutankhamun Galleries,Cash,200.0,400.0
+GEM0458,2026-10-09,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0459,2026-10-08,Egyptian,Adult,3,Main Galleries,Card,200.0,600.0
+GEM0460,2026-10-31,Egyptian,Student/Child,2,Tutankhamun Galleries,Cash,100.0,200.0
+GEM0461,2026-10-01,Foreign,Adult,6,Tutankhamun Galleries,Mobile Wallet,1570.0,9420.0
+GEM0462,2026-10-16,Foreign,Student/Child,1,Grand Staircase,Online,790.0,790.0
+GEM0463,2026-10-04,Foreign,Adult,3,Hanging Obelisk,Online,1570.0,4710.0
+GEM0464,2026-10-09,Foreign,Adult,2,Main Galleries,Card,1570.0,3140.0
+GEM0465,2026-10-03,Egyptian,Adult,6,Tutankhamun Galleries,Mobile Wallet,200.0,1200.0
+GEM0466,2026-10-05,Egyptian,Adult,3,Tutankhamun Galleries,Cash,200.0,600.0
+GEM0467,2026-10-11,Egyptian,Adult,2,Grand Staircase,Online,200.0,400.0
+GEM0468,2026-10-07,Foreign,Adult,5,Grand Staircase,Card,1570.0,7850.0
+GEM0469,2026-10-22,Foreign,Adult,2,Main Galleries,Mobile Wallet,1570.0,3140.0
+GEM0470,2026-10-15,Egyptian,Adult,5,Tutankhamun Galleries,Card,200.0,1000.0
+GEM0471,2026-10-26,Resident,Adult,4,Hanging Obelisk,Card,790.0,3160.0
+GEM0472,2026-10-12,Foreign,Adult,1,Hanging Obelisk,Card,1570.0,1570.0
+GEM0473,2026-10-30,Egyptian,Adult,2,Tutankhamun Galleries,Online,200.0,400.0
+GEM0474,2026-10-15,Egyptian,Adult,2,Children's Museum,Card,200.0,400.0
+GEM0475,2026-10-25,Egyptian,Adult,2,Tutankhamun Galleries,Cash,200.0,400.0
+GEM0476,2026-10-09,Foreign,Adult,1,Tutankhamun Galleries,Mobile Wallet,1570.0,1570.0
+GEM0477,2026-10-15,Egyptian,Adult,4,Main Galleries,Cash,200.0,800.0
+GEM0478,2026-10-11,Foreign,Adult,3,Tutankhamun Galleries,Online,1570.0,4710.0
+GEM0479,2026-10-27,Egyptian,Adult,2,Tutankhamun Galleries,Cash,200.0,400.0
+GEM0480,2026-10-30,Egyptian,Student/Child,3,Tutankhamun Galleries,Card,100.0,300.0
+GEM0481,2026-10-12,Foreign,Student/Child,4,Grand Staircase,Card,790.0,3160.0
+GEM0482,2026-10-11,Egyptian,Adult,2,Tutankhamun Galleries,Cash,200.0,400.0
+GEM0483,2026-10-07,Foreign,Adult,3,Main Galleries,Card,1570.0,4710.0
+GEM0484,2026-10-17,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0485,2026-10-17,Foreign,Adult,1,Grand Staircase,Online,1570.0,1570.0
+GEM0486,2026-10-12,Egyptian,Adult,4,Tutankhamun Galleries,Cash,200.0,800.0
+GEM0487,2026-10-28,Egyptian,Student/Child,2,Children's Museum,Mobile Wallet,100.0,200.0
+GEM0488,2026-10-22,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0489,2026-10-16,Foreign,Student/Child,1,Main Galleries,Cash,790.0,790.0
+GEM0490,2026-10-09,Foreign,Adult,1,Hanging Obelisk,Online,1570.0,1570.0
+GEM0491,2026-10-22,Egyptian,Adult,5,Main Galleries,Cash,200.0,1000.0
+GEM0492,2026-10-16,Foreign,Student/Child,1,Children's Museum,Mobile Wallet,790.0,790.0
+GEM0493,2026-10-07,Egyptian,Adult,3,Grand Staircase,Online,200.0,600.0
+GEM0494,2026-10-01,Egyptian,Adult,2,Children's Museum,Card,200.0,400.0
+GEM0495,2026-10-13,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0496,2026-10-26,Egyptian,Student/Child,4,Unknown,Mobile Wallet,100.0,400.0
+GEM0497,2026-10-18,Foreign,Adult,3,Grand Staircase,Online,1570.0,4710.0
+GEM0498,2026-10-24,Foreign,Student/Child,1,Grand Staircase,Card,790.0,790.0
+GEM0499,2026-10-19,Foreign,Adult,2,Tutankhamun Galleries,Card,1570.0,3140.0
+GEM0500,2026-10-23,Egyptian,Adult,4,Grand Staircase,Cash,200.0,800.0
+GEM0501,2026-10-23,Foreign,Adult,3,Hanging Obelisk,Online,1570.0,4710.0
+GEM0502,2026-10-29,Foreign,Adult,2,Children's Museum,Cash,1570.0,3140.0
+GEM0503,2026-10-08,Foreign,Adult,2,Main Galleries,Mobile Wallet,1570.0,3140.0
+GEM0504,2026-10-17,Egyptian,Adult,1,Tutankhamun Galleries,Online,200.0,200.0
+GEM0505,2026-10-18,Egyptian,Adult,2,Main Galleries,Card,200.0,400.0
+GEM0506,2026-10-16,Foreign,Adult,5,Main Galleries,Card,1570.0,7850.0
+GEM0507,2026-10-16,Foreign,Adult,1,Unknown,Online,1570.0,1570.0
+GEM0508,2026-10-09,Egyptian,Adult,4,Tutankhamun Galleries,Online,200.0,800.0
+GEM0509,2026-10-19,Egyptian,Adult,4,Tutankhamun Galleries,Cash,200.0,800.0
+GEM0510,2026-10-10,Egyptian,Student/Child,2,Children's Museum,Online,100.0,200.0
+GEM0511,2026-10-12,Foreign,Student/Child,6,Grand Staircase,Card,790.0,4740.0
+GEM0512,2026-10-26,Foreign,Adult,2,Tutankhamun Galleries,Card,1570.0,3140.0
+GEM0513,2026-10-22,Foreign,Adult,2,Tutankhamun Galleries,Card,1570.0,3140.0
+GEM0514,2026-10-10,Foreign,Adult,1,Main Galleries,Card,1570.0,1570.0
+GEM0515,2026-10-12,Egyptian,Adult,1,Tutankhamun Galleries,Card,200.0,200.0
+GEM0516,2026-10-02,Foreign,Adult,3,Tutankhamun Galleries,Mobile Wallet,1570.0,4710.0
+GEM0517,2026-10-04,Egyptian,Student/Child,2,Children's Museum,Mobile Wallet,100.0,200.0
+GEM0518,2026-10-20,Foreign,Adult,2,Hanging Obelisk,Card,1570.0,3140.0
+GEM0519,2026-10-25,Foreign,Adult,3,Grand Staircase,Cash,1570.0,4710.0
+GEM0520,2026-10-31,Foreign,Student/Child,5,Grand Staircase,Cash,790.0,3950.0
+GEM0521,2026-10-24,Egyptian,Adult,2,Main Galleries,Mobile Wallet,200.0,400.0
+GEM0522,2026-10-19,Foreign,Adult,1,Grand Staircase,Cash,1570.0,1570.0
+GEM0523,2026-10-19,Foreign,Adult,2,Main Galleries,Online,1570.0,3140.0
+GEM0524,2026-10-22,Egyptian,Adult,1,Tutankhamun Galleries,Card,200.0,200.0
+GEM0525,2026-10-05,Foreign,Adult,3,Hanging Obelisk,Mobile Wallet,1570.0,4710.0
+GEM0526,2026-10-29,Egyptian,Adult,3,Unknown,Card,200.0,600.0
+GEM0527,2026-10-23,Resident,Adult,5,Tutankhamun Galleries,Online,790.0,3950.0
+GEM0528,2026-10-16,Foreign,Student/Child,1,Hanging Obelisk,Online,790.0,790.0
+GEM0529,2026-10-12,Resident,Adult,4,Children's Museum,Mobile Wallet,790.0,3160.0
+GEM0530,2026-10-19,Egyptian,Student/Child,2,Grand Staircase,Cash,100.0,200.0
+GEM0531,2026-10-09,Egyptian,Adult,3,Hanging Obelisk,Cash,200.0,600.0
+GEM0532,2026-10-03,Egyptian,Adult,4,Hanging Obelisk,Online,200.0,800.0
+GEM0533,2026-10-06,Resident,Adult,2,Main Galleries,Online,790.0,1580.0
+GEM0534,2026-10-20,Foreign,Adult,2,Hanging Obelisk,Card,1570.0,3140.0
+GEM0535,2026-10-23,Egyptian,Adult,2,Tutankhamun Galleries,Cash,200.0,400.0
+GEM0536,2026-10-31,Foreign,Student/Child,5,Unknown,Mobile Wallet,790.0,3950.0
+GEM0537,2026-10-06,Foreign,Adult,3,Tutankhamun Galleries,Online,1570.0,4710.0
+GEM0538,2026-10-16,Egyptian,Student/Child,1,Main Galleries,Cash,100.0,100.0
+GEM0539,2026-10-30,Foreign,Adult,1,Grand Staircase,Cash,1570.0,1570.0
+GEM0540,2026-10-07,Egyptian,Adult,2,Tutankhamun Galleries,Unknown,200.0,400.0
+GEM0541,2026-10-07,Foreign,Student/Child,1,Tutankhamun Galleries,Card,790.0,790.0
+GEM0542,2026-10-02,Foreign,Adult,2,Tutankhamun Galleries,Online,1570.0,3140.0
+GEM0543,2026-10-10,Egyptian,Adult,4,Grand Staircase,Online,200.0,800.0
+GEM0544,2026-10-19,Foreign,Adult,1,Grand Staircase,Mobile Wallet,1570.0,1570.0
+GEM0545,2026-10-26,Foreign,Adult,4,Tutankhamun Galleries,Mobile Wallet,1570.0,6280.0
+GEM0546,2026-10-19,Egyptian,Adult,1,Tutankhamun Galleries,Card,200.0,200.0
+GEM0547,2026-10-12,Egyptian,Adult,1,Hanging Obelisk,Online,200.0,200.0
+GEM0548,2026-10-11,Foreign,Adult,3,Grand Staircase,Mobile Wallet,1570.0,4710.0
+GEM0549,2026-10-01,Resident,Student/Child,4,Main Galleries,Online,400.0,1600.0
+GEM0550,2026-10-23,Foreign,Adult,5,Tutankhamun Galleries,Online,1570.0,7850.0
+GEM0551,2026-10-10,Egyptian,Adult,3,Grand Staircase,Card,200.0,600.0
+GEM0552,2026-10-03,Resident,Adult,6,Main Galleries,Mobile Wallet,790.0,4740.0
+GEM0553,2026-10-04,Foreign,Adult,3,Hanging Obelisk,Card,1570.0,4710.0
+GEM0554,2026-10-25,Egyptian,Student/Child,1,Main Galleries,Online,100.0,100.0
+GEM0555,2026-10-07,Foreign,Adult,5,Children's Museum,Cash,1570.0,7850.0
+GEM0556,2026-10-10,Resident,Adult,4,Tutankhamun Galleries,Cash,790.0,3160.0
+GEM0557,2026-10-05,Foreign,Adult,3,Grand Staircase,Mobile Wallet,1570.0,4710.0
+GEM0558,2026-10-01,Foreign,Student/Child,2,Tutankhamun Galleries,Card,790.0,1580.0
+GEM0559,2026-10-06,Foreign,Student/Child,2,Main Galleries,Cash,790.0,1580.0
+GEM0560,2026-10-02,Foreign,Adult,2,Main Galleries,Card,1570.0,3140.0
+GEM0561,2026-10-19,Egyptian,Student/Child,1,Grand Staircase,Online,100.0,100.0
+GEM0562,2026-10-31,Egyptian,Adult,5,Tutankhamun Galleries,Cash,200.0,1000.0
+GEM0563,2026-10-20,Egyptian,Adult,2,Main Galleries,Mobile Wallet,200.0,400.0
+GEM0564,2026-10-28,Egyptian,Student/Child,2,Hanging Obelisk,Card,100.0,200.0
+GEM0565,2026-10-03,Resident,Adult,5,Grand Staircase,Card,790.0,3950.0
+GEM0566,2026-10-16,Foreign,Adult,2,Hanging Obelisk,Online,1570.0,3140.0
+GEM0567,2026-10-24,Foreign,Adult,1,Hanging Obelisk,Card,1570.0,1570.0
+GEM0568,2026-10-20,Foreign,Adult,4,Tutankhamun Galleries,Card,1570.0,6280.0
+GEM0569,2026-10-31,Egyptian,Adult,2,Grand Staircase,Cash,200.0,400.0
+GEM0570,2026-10-19,Foreign,Adult,2,Grand Staircase,Card,1570.0,3140.0
+GEM0571,2026-10-01,Foreign,Adult,2,Tutankhamun Galleries,Mobile Wallet,1570.0,3140.0
+GEM0572,2026-10-10,Egyptian,Adult,6,Grand Staircase,Card,200.0,1200.0
+GEM0573,2026-10-01,Foreign,Adult,5,Children's Museum,Card,1570.0,7850.0
+GEM0574,2026-10-24,Egyptian,Adult,4,Tutankhamun Galleries,Card,200.0,800.0
+GEM0575,2026-10-02,Foreign,Student/Child,2,Main Galleries,Mobile Wallet,790.0,1580.0
+GEM0576,2026-10-29,Egyptian,Adult,6,Children's Museum,Online,200.0,1200.0
+GEM0577,2026-10-23,Foreign,Adult,3,Main Galleries,Online,1570.0,4710.0
+GEM0578,2026-10-25,Foreign,Adult,2,Children's Museum,Card,1570.0,3140.0
+GEM0579,2026-10-28,Egyptian,Adult,2,Main Galleries,Online,200.0,400.0
+GEM0580,2026-10-18,Egyptian,Adult,2,Tutankhamun Galleries,Card,200.0,400.0
+GEM0581,2026-10-09,Egyptian,Adult,3,Grand Staircase,Online,200.0,600.0
+GEM0582,2026-10-09,Foreign,Adult,1,Tutankhamun Galleries,Card,1570.0,1570.0
+GEM0583,2026-10-25,Egyptian,Adult,1,Main Galleries,Online,200.0,200.0
+GEM0584,2026-10-08,Egyptian,Adult,2,Tutankhamun Galleries,Online,200.0,400.0
+GEM0585,2026-10-07,Egyptian,Adult,2,Tutankhamun Galleries,Card,200.0,400.0
+GEM0586,2026-10-19,Foreign,Student/Child,4,Grand Staircase,Online,790.0,3160.0
+GEM0587,2026-10-11,Foreign,Adult,1,Children's Museum,Card,1570.0,1570.0
+GEM0588,2026-10-02,Resident,Adult,5,Grand Staircase,Online,790.0,3950.0
+GEM0589,2026-10-24,Foreign,Adult,4,Hanging Obelisk,Mobile Wallet,1570.0,6280.0
+GEM0590,2026-10-25,Foreign,Adult,2,Grand Staircase,Online,1570.0,3140.0
+GEM0591,2026-10-24,Foreign,Adult,4,Hanging Obelisk,Unknown,1570.0,6280.0
+GEM0592,2026-10-07,Egyptian,Adult,2,Main Galleries,Online,200.0,400.0
+GEM0593,2026-10-06,Egyptian,Student/Child,4,Grand Staircase,Cash,100.0,400.0
+GEM0594,2026-10-03,Foreign,Adult,3,Grand Staircase,Online,1570.0,4710.0
+GEM0595,2026-10-05,Resident,Adult,4,Hanging Obelisk,Online,790.0,3160.0
+GEM0596,2026-10-27,Resident,Student/Child,6,Main Galleries,Online,400.0,2400.0
+GEM0597,2026-10-03,Foreign,Adult,2,Children's Museum,Online,1570.0,3140.0
+GEM0598,2026-10-31,Foreign,Adult,3,Main Galleries,Online,1570.0,4710.0
+GEM0599,2026-10-24,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0600,2026-10-16,Egyptian,Student/Child,4,Tutankhamun Galleries,Cash,100.0,400.0
+GEM0601,2026-10-25,Foreign,Adult,2,Main Galleries,Cash,1570.0,3140.0
+GEM0602,2026-10-06,Foreign,Adult,2,Children's Museum,Mobile Wallet,1570.0,3140.0
+GEM0603,2026-10-23,Egyptian,Adult,1,Main Galleries,Card,200.0,200.0
+GEM0604,2026-10-16,Foreign,Adult,2,Main Galleries,Mobile Wallet,1570.0,3140.0
+GEM0605,2026-10-10,Egyptian,Student/Child,5,Tutankhamun Galleries,Card,100.0,500.0
+GEM0606,2026-10-09,Egyptian,Student/Child,1,Hanging Obelisk,Online,100.0,100.0
+GEM0607,2026-10-30,Foreign,Student/Child,2,Grand Staircase,Mobile Wallet,790.0,1580.0
+GEM0608,2026-10-30,Egyptian,Adult,2,Tutankhamun Galleries,Card,200.0,400.0
+GEM0609,2026-10-07,Foreign,Adult,4,Tutankhamun Galleries,Online,1570.0,6280.0
+GEM0610,2026-10-21,Foreign,Adult,2,Hanging Obelisk,Card,1570.0,3140.0
+GEM0611,2026-10-23,Foreign,Adult,3,Children's Museum,Online,1570.0,4710.0
+GEM0612,2026-10-22,Foreign,Student/Child,3,Grand Staircase,Card,790.0,2370.0
+GEM0613,2026-10-21,Foreign,Student/Child,1,Tutankhamun Galleries,Mobile Wallet,790.0,790.0
+GEM0614,2026-10-02,Egyptian,Adult,3,Tutankhamun Galleries,Card,200.0,600.0
+GEM0615,2026-10-17,Egyptian,Adult,1,Tutankhamun Galleries,Online,200.0,200.0
+GEM0616,2026-10-15,Foreign,Adult,2,Main Galleries,Card,1570.0,3140.0
+GEM0617,2026-10-28,Egyptian,Adult,5,Children's Museum,Mobile Wallet,200.0,1000.0
+GEM0618,2026-10-21,Egyptian,Adult,2,Main Galleries,Online,200.0,400.0
+GEM0619,2026-10-13,Foreign,Student/Child,3,Children's Museum,Card,790.0,2370.0
+GEM0620,2026-10-22,Egyptian,Adult,1,Tutankhamun Galleries,Card,200.0,200.0
+GEM0621,2026-10-23,Foreign,Adult,2,Tutankhamun Galleries,Cash,1570.0,3140.0
+GEM0622,2026-10-11,Foreign,Adult,3,Hanging Obelisk,Card,1570.0,4710.0
+GEM0623,2026-10-03,Egyptian,Student/Child,2,Children's Museum,Card,100.0,200.0
+GEM0624,2026-10-19,Resident,Adult,3,Hanging Obelisk,Card,790.0,2370.0
+GEM0625,2026-10-18,Foreign,Student/Child,2,Hanging Obelisk,Online,790.0,1580.0
+GEM0626,2026-10-07,Foreign,Adult,2,Grand Staircase,Online,1570.0,3140.0
+GEM0627,2026-10-15,Egyptian,Adult,3,Tutankhamun Galleries,Card,200.0,600.0
+GEM0628,2026-10-05,Resident,Adult,4,Unknown,Card,790.0,3160.0
+GEM0629,2026-10-02,Foreign,Student/Child,2,Hanging Obelisk,Card,790.0,1580.0
+GEM0630,2026-10-11,Egyptian,Adult,1,Main Galleries,Card,200.0,200.0
+GEM0631,2026-10-11,Egyptian,Adult,2,Children's Museum,Online,200.0,400.0
+GEM0632,2026-10-09,Foreign,Adult,1,Main Galleries,Online,1570.0,1570.0
+GEM0633,2026-10-24,Foreign,Student/Child,3,Main Galleries,Card,790.0,2370.0
+GEM0634,2026-10-03,Foreign,Student/Child,1,Hanging Obelisk,Online,790.0,790.0
+GEM0635,2026-10-10,Egyptian,Adult,1,Tutankhamun Galleries,Cash,200.0,200.0
+GEM0636,2026-10-11,Foreign,Adult,3,Hanging Obelisk,Card,1570.0,4710.0
+GEM0637,2026-10-18,Egyptian,Adult,3,Main Galleries,Cash,200.0,600.0
+GEM0638,2026-10-25,Egyptian,Adult,2,Grand Staircase,Online,200.0,400.0
+GEM0639,2026-10-17,Foreign,Student/Child,2,Main Galleries,Online,790.0,1580.0
+GEM0640,2026-10-17,Foreign,Adult,2,Main Galleries,Mobile Wallet,1570.0,3140.0
+GEM0641,2026-10-14,Egyptian,Adult,2,Main Galleries,Online,200.0,400.0
+GEM0642,2026-10-25,Foreign,Student/Child,5,Grand Staircase,Card,790.0,3950.0
+GEM0643,2026-10-23,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0644,2026-10-09,Foreign,Adult,4,Tutankhamun Galleries,Mobile Wallet,1570.0,6280.0
+GEM0645,2026-10-16,Foreign,Student/Child,2,Grand Staircase,Cash,790.0,1580.0
+GEM0646,2026-10-22,Foreign,Adult,1,Grand Staircase,Card,1570.0,1570.0
+GEM0647,2026-10-25,Foreign,Student/Child,1,Hanging Obelisk,Cash,790.0,790.0
+GEM0648,2026-10-28,Egyptian,Adult,4,Grand Staircase,Cash,200.0,800.0
+GEM0649,2026-10-15,Foreign,Student/Child,2,Tutankhamun Galleries,Mobile Wallet,790.0,1580.0
+GEM0650,2026-10-06,Foreign,Adult,4,Grand Staircase,Card,1570.0,6280.0
+GEM0651,2026-10-23,Egyptian,Adult,3,Tutankhamun Galleries,Online,200.0,600.0
+GEM0652,2026-10-04,Resident,Adult,5,Main Galleries,Card,790.0,3950.0
+GEM0653,2026-10-13,Foreign,Adult,2,Main Galleries,Card,1570.0,3140.0
+GEM0654,2026-10-25,Foreign,Adult,1,Grand Staircase,Mobile Wallet,1570.0,1570.0
+GEM0655,2026-10-16,Egyptian,Student/Child,4,Hanging Obelisk,Online,100.0,400.0
+GEM0656,2026-10-27,Foreign,Student/Child,3,Children's Museum,Card,790.0,2370.0
+GEM0657,2026-10-14,Egyptian,Adult,2,Hanging Obelisk,Card,200.0,400.0
+GEM0658,2026-10-20,Egyptian,Adult,2,Main Galleries,Card,200.0,400.0
+GEM0659,2026-10-23,Foreign,Adult,1,Tutankhamun Galleries,Online,1570.0,1570.0
+GEM0660,2026-10-23,Foreign,Adult,1,Grand Staircase,Card,1570.0,1570.0
+GEM0661,2026-10-04,Egyptian,Student/Child,1,Main Galleries,Card,100.0,100.0
+GEM0662,2026-10-23,Egyptian,Adult,6,Grand Staircase,Online,200.0,1200.0
+GEM0663,2026-10-07,Foreign,Adult,1,Tutankhamun Galleries,Cash,1570.0,1570.0
+GEM0664,2026-10-05,Egyptian,Student/Child,2,Grand Staircase,Cash,100.0,200.0
+GEM0665,2026-10-17,Resident,Adult,2,Grand Staircase,Unknown,790.0,1580.0
+GEM0666,2026-10-17,Resident,Adult,1,Main Galleries,Card,790.0,790.0
+GEM0667,2026-10-15,Egyptian,Adult,2,Tutankhamun Galleries,Cash,200.0,400.0
+GEM0668,2026-10-30,Egyptian,Adult,2,Children's Museum,Cash,200.0,400.0
+GEM0669,2026-10-12,Foreign,Student/Child,2,Grand Staircase,Mobile Wallet,790.0,1580.0
+GEM0670,2026-10-16,Foreign,Adult,2,Hanging Obelisk,Card,1570.0,3140.0
+GEM0671,2026-10-02,Egyptian,Adult,4,Grand Staircase,Cash,200.0,800.0
+GEM0672,2026-10-22,Foreign,Adult,3,Tutankhamun Galleries,Card,1570.0,4710.0
+GEM0673,2026-10-15,Egyptian,Adult,6,Grand Staircase,Card,200.0,1200.0
+GEM0674,2026-10-26,Foreign,Adult,2,Main Galleries,Cash,1570.0,3140.0
+GEM0675,2026-10-11,Foreign,Adult,2,Tutankhamun Galleries,Card,1570.0,3140.0
+GEM0676,2026-10-10,Egyptian,Adult,2,Main Galleries,Card,200.0,400.0
+GEM0677,2026-10-28,Foreign,Student/Child,1,Main Galleries,Card,790.0,790.0
+GEM0678,2026-10-15,Foreign,Adult,2,Children's Museum,Mobile Wallet,1570.0,3140.0
+GEM0679,2026-10-28,Egyptian,Adult,1,Grand Staircase,Card,200.0,200.0
+GEM0680,2026-10-20,Resident,Adult,2,Tutankhamun Galleries,Online,790.0,1580.0
+GEM0681,2026-10-07,Egyptian,Adult,1,Tutankhamun Galleries,Card,200.0,200.0
+GEM0682,2026-10-16,Foreign,Student/Child,1,Tutankhamun Galleries,Mobile Wallet,790.0,790.0
+GEM0683,2026-10-03,Resident,Adult,5,Tutankhamun Galleries,Card,790.0,3950.0
+GEM0684,2026-10-24,Egyptian,Adult,3,Main Galleries,Cash,200.0,600.0
+GEM0685,2026-10-12,Egyptian,Adult,2,Children's Museum,Online,200.0,400.0
+GEM0686,2026-10-26,Foreign,Adult,1,Children's Museum,Card,1570.0,1570.0
+GEM0687,2026-10-18,Foreign,Student/Child,2,Tutankhamun Galleries,Card,790.0,1580.0
+GEM0688,2026-10-09,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0689,2026-10-25,Foreign,Adult,2,Grand Staircase,Cash,1570.0,3140.0
+GEM0690,2026-10-23,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0691,2026-10-23,Resident,Student/Child,2,Tutankhamun Galleries,Unknown,400.0,800.0
+GEM0692,2026-10-12,Foreign,Adult,2,Hanging Obelisk,Card,1570.0,3140.0
+GEM0693,2026-10-20,Resident,Student/Child,5,Tutankhamun Galleries,Cash,400.0,2000.0
+GEM0694,2026-10-01,Resident,Adult,3,Children's Museum,Cash,790.0,2370.0
+GEM0695,2026-10-09,Egyptian,Adult,2,Tutankhamun Galleries,Online,200.0,400.0
+GEM0696,2026-10-15,Foreign,Adult,1,Grand Staircase,Cash,1570.0,1570.0
+GEM0697,2026-10-26,Egyptian,Adult,4,Grand Staircase,Card,200.0,800.0
+GEM0698,2026-10-06,Egyptian,Adult,3,Main Galleries,Card,200.0,600.0
+GEM0699,2026-10-08,Egyptian,Adult,4,Hanging Obelisk,Card,200.0,800.0
+GEM0700,2026-10-21,Resident,Adult,1,Unknown,Cash,790.0,790.0
+GEM0701,2026-10-31,Foreign,Adult,1,Main Galleries,Mobile Wallet,1570.0,1570.0
+GEM0702,2026-10-09,Egyptian,Adult,5,Hanging Obelisk,Card,200.0,1000.0
+GEM0703,2026-10-29,Foreign,Adult,3,Main Galleries,Cash,1570.0,4710.0
+GEM0704,2026-10-24,Foreign,Adult,1,Tutankhamun Galleries,Online,1570.0,1570.0
+GEM0705,2026-10-13,Foreign,Adult,4,Tutankhamun Galleries,Unknown,1570.0,6280.0
+GEM0706,2026-10-20,Egyptian,Adult,6,Grand Staircase,Cash,200.0,1200.0
+GEM0707,2026-10-16,Egyptian,Adult,3,Hanging Obelisk,Card,200.0,600.0
+GEM0708,2026-10-28,Foreign,Adult,3,Tutankhamun Galleries,Online,1570.0,4710.0
+GEM0709,2026-10-30,Foreign,Adult,5,Children's Museum,Card,1570.0,7850.0
+GEM0710,2026-10-24,Egyptian,Adult,2,Hanging Obelisk,Online,200.0,400.0
+GEM0711,2026-10-14,Egyptian,Adult,1,Grand Staircase,Unknown,200.0,200.0
+GEM0712,2026-10-19,Foreign,Adult,2,Tutankhamun Galleries,Mobile Wallet,1570.0,3140.0
+GEM0713,2026-10-02,Foreign,Student/Child,1,Main Galleries,Cash,790.0,790.0
+GEM0714,2026-10-16,Egyptian,Adult,4,Tutankhamun Galleries,Mobile Wallet,200.0,800.0
+GEM0715,2026-10-17,Resident,Adult,3,Tutankhamun Galleries,Card,790.0,2370.0
+GEM0716,2026-10-21,Foreign,Adult,3,Main Galleries,Online,1570.0,4710.0
+GEM0717,2026-10-22,Egyptian,Adult,2,Main Galleries,Online,200.0,400.0
+GEM0718,2026-10-21,Foreign,Adult,3,Main Galleries,Mobile Wallet,1570.0,4710.0
+GEM0719,2026-10-16,Foreign,Adult,2,Main Galleries,Card,1570.0,3140.0
+GEM0720,2026-10-11,Egyptian,Adult,2,Children's Museum,Card,200.0,400.0
+GEM0721,2026-10-15,Egyptian,Student/Child,6,Tutankhamun Galleries,Mobile Wallet,100.0,600.0
+GEM0722,2026-10-30,Foreign,Student/Child,2,Children's Museum,Card,790.0,1580.0
+GEM0723,2026-10-24,Egyptian,Adult,1,Grand Staircase,Online,200.0,200.0
+GEM0724,2026-10-31,Egyptian,Adult,3,Main Galleries,Mobile Wallet,200.0,600.0
+GEM0725,2026-10-31,Egyptian,Adult,2,Grand Staircase,Mobile Wallet,200.0,400.0
+GEM0726,2026-10-23,Foreign,Adult,3,Main Galleries,Cash,1570.0,4710.0
+GEM0727,2026-10-22,Egyptian,Adult,2,Tutankhamun Galleries,Card,200.0,400.0
+GEM0728,2026-10-28,Foreign,Adult,2,Tutankhamun Galleries,Mobile Wallet,1570.0,3140.0
+GEM0729,2026-10-08,Egyptian,Adult,2,Children's Museum,Mobile Wallet,200.0,400.0
+GEM0730,2026-10-10,Foreign,Student/Child,2,Grand Staircase,Cash,790.0,1580.0
+GEM0731,2026-10-06,Foreign,Student/Child,3,Tutankhamun Galleries,Cash,790.0,2370.0
+GEM0732,2026-10-16,Foreign,Adult,1,Hanging Obelisk,Card,1570.0,1570.0
+GEM0733,2026-10-04,Egyptian,Adult,2,Hanging Obelisk,Card,200.0,400.0
+GEM0734,2026-10-23,Foreign,Adult,5,Main Galleries,Card,1570.0,7850.0
+GEM0735,2026-10-25,Foreign,Adult,1,Tutankhamun Galleries,Card,1570.0,1570.0
+GEM0736,2026-10-05,Foreign,Adult,2,Grand Staircase,Online,1570.0,3140.0
+GEM0737,2026-10-22,Foreign,Adult,4,Tutankhamun Galleries,Mobile Wallet,1570.0,6280.0
+GEM0738,2026-10-05,Foreign,Adult,2,Main Galleries,Cash,1570.0,3140.0
+GEM0739,2026-10-13,Egyptian,Student/Child,2,Grand Staircase,Card,100.0,200.0
+GEM0740,2026-10-21,Foreign,Adult,2,Hanging Obelisk,Cash,1570.0,3140.0
+GEM0741,2026-10-23,Egyptian,Student/Child,3,Hanging Obelisk,Mobile Wallet,100.0,300.0
+GEM0742,2026-10-19,Foreign,Student/Child,3,Children's Museum,Mobile Wallet,790.0,2370.0
+GEM0743,2026-10-03,Egyptian,Adult,6,Grand Staircase,Cash,200.0,1200.0
+GEM0744,2026-10-02,Foreign,Adult,2,Grand Staircase,Mobile Wallet,1570.0,3140.0
+GEM0745,2026-10-11,Foreign,Student/Child,6,Main Galleries,Mobile Wallet,790.0,4740.0
+GEM0746,2026-10-02,Foreign,Student/Child,1,Grand Staircase,Mobile Wallet,790.0,790.0
+GEM0747,2026-10-09,Foreign,Student/Child,3,Unknown,Card,790.0,2370.0
+GEM0748,2026-10-12,Egyptian,Adult,2,Main Galleries,Unknown,200.0,400.0
+GEM0749,2026-10-26,Egyptian,Adult,4,Grand Staircase,Card,200.0,800.0
+GEM0750,2026-10-12,Egyptian,Adult,1,Tutankhamun Galleries,Cash,200.0,200.0
+GEM0751,2026-10-11,Resident,Adult,2,Main Galleries,Cash,790.0,1580.0
+GEM0752,2026-10-23,Foreign,Adult,1,Tutankhamun Galleries,Card,1570.0,1570.0
+GEM0753,2026-10-20,Resident,Adult,2,Grand Staircase,Cash,790.0,1580.0
+GEM0754,2026-10-17,Foreign,Student/Child,4,Tutankhamun Galleries,Cash,790.0,3160.0
+GEM0755,2026-10-18,Resident,Student/Child,1,Tutankhamun Galleries,Online,400.0,400.0
+GEM0756,2026-10-13,Resident,Adult,1,Children's Museum,Card,790.0,790.0
+GEM0757,2026-10-20,Foreign,Adult,2,Tutankhamun Galleries,Mobile Wallet,1570.0,3140.0
+GEM0758,2026-10-12,Egyptian,Adult,1,Grand Staircase,Online,200.0,200.0
+GEM0759,2026-10-30,Egyptian,Adult,2,Tutankhamun Galleries,Mobile Wallet,200.0,400.0
+GEM0760,2026-10-24,Foreign,Adult,2,Main Galleries,Online,1570.0,3140.0
+GEM0761,2026-10-23,Egyptian,Adult,4,Grand Staircase,Card,200.0,800.0
+GEM0762,2026-10-15,Egyptian,Adult,3,Tutankhamun Galleries,Card,200.0,600.0
+GEM0763,2026-10-03,Egyptian,Adult,1,Tutankhamun Galleries,Online,200.0,200.0
+GEM0764,2026-10-16,Foreign,Student/Child,5,Main Galleries,Cash,790.0,3950.0
+GEM0765,2026-10-03,Foreign,Adult,2,Children's Museum,Online,1570.0,3140.0
+GEM0766,2026-10-02,Foreign,Adult,4,Main Galleries,Mobile Wallet,1570.0,6280.0
+GEM0767,2026-10-04,Egyptian,Adult,2,Grand Staircase,Cash,200.0,400.0
+GEM0768,2026-10-02,Egyptian,Adult,1,Tutankhamun Galleries,Mobile Wallet,200.0,200.0
+GEM0769,2026-10-03,Egyptian,Adult,2,Grand Staircase,Online,200.0,400.0
+GEM0770,2026-10-07,Egyptian,Adult,5,Main Galleries,Mobile Wallet,200.0,1000.0
+GEM0771,2026-10-30,Egyptian,Student/Child,3,Grand Staircase,Online,100.0,300.0
+GEM0772,2026-10-06,Egyptian,Adult,1,Hanging Obelisk,Mobile Wallet,200.0,200.0
+GEM0773,2026-10-20,Foreign,Adult,3,Children's Museum,Cash,1570.0,4710.0
+GEM0774,2026-10-17,Egyptian,Adult,5,Grand Staircase,Card,200.0,1000.0
+GEM0775,2026-10-01,Foreign,Adult,3,Children's Museum,Card,1570.0,4710.0
+GEM0776,2026-10-21,Foreign,Adult,1,Children's Museum,Mobile Wallet,1570.0,1570.0
+GEM0777,2026-10-03,Egyptian,Adult,2,Tutankhamun Galleries,Cash,200.0,400.0
+GEM0778,2026-10-06,Egyptian,Adult,2,Children's Museum,Mobile Wallet,200.0,400.0
+GEM0779,2026-10-15,Egyptian,Student/Child,2,Tutankhamun Galleries,Card,100.0,200.0
+GEM0780,2026-10-14,Foreign,Student/Child,3,Tutankhamun Galleries,Mobile Wallet,790.0,2370.0
+GEM0781,2026-10-09,Foreign,Student/Child,2,Grand Staircase,Online,790.0,1580.0
+GEM0782,2026-10-10,Egyptian,Adult,2,Main Galleries,Online,200.0,400.0
+GEM0783,2026-10-03,Foreign,Adult,1,Grand Staircase,Card,1570.0,1570.0
+GEM0784,2026-10-21,Foreign,Adult,2,Children's Museum,Mobile Wallet,1570.0,3140.0
+GEM0785,2026-10-29,Egyptian,Adult,4,Children's Museum,Card,200.0,800.0
+GEM0786,2026-10-17,Foreign,Adult,2,Grand Staircase,Card,1570.0,3140.0
+GEM0787,2026-10-07,Egyptian,Student/Child,2,Tutankhamun Galleries,Card,100.0,200.0
+GEM0788,2026-10-22,Foreign,Adult,3,Grand Staircase,Cash,1570.0,4710.0
+GEM0789,2026-10-03,Resident,Adult,2,Children's Museum,Mobile Wallet,790.0,1580.0
+GEM0790,2026-10-11,Foreign,Student/Child,1,Grand Staircase,Card,790.0,790.0
+GEM0791,2026-10-17,Foreign,Adult,3,Main Galleries,Card,1570.0,4710.0
+GEM0792,2026-10-17,Egyptian,Adult,4,Tutankhamun Galleries,Mobile Wallet,200.0,800.0
+GEM0793,2026-10-31,Foreign,Adult,3,Main Galleries,Card,1570.0,4710.0
+GEM0794,2026-10-26,Foreign,Adult,3,Main Galleries,Cash,1570.0,4710.0
+GEM0795,2026-10-19,Egyptian,Student/Child,2,Tutankhamun Galleries,Card,100.0,200.0
+GEM0796,2026-10-03,Foreign,Student/Child,4,Grand Staircase,Cash,790.0,3160.0
+GEM0797,2026-10-17,Egyptian,Student/Child,3,Tutankhamun Galleries,Mobile Wallet,100.0,300.0
+GEM0798,2026-10-14,Foreign,Adult,2,Hanging Obelisk,Card,1570.0,3140.0
+GEM0799,2026-10-16,Egyptian,Adult,1,Tutankhamun Galleries,Card,200.0,200.0
+GEM0800,2026-10-16,Foreign,Adult,4,Grand Staircase,Card,1570.0,6280.0
+GEM0801,2026-10-16,Foreign,Adult,2,Tutankhamun Galleries,Card,1570.0,3140.0
+GEM0802,2026-10-14,Egyptian,Adult,2,Grand Staircase,Online,200.0,400.0
+GEM0803,2026-10-18,Egyptian,Adult,2,Main Galleries,Online,200.0,400.0
+GEM0804,2026-10-30,Egyptian,Student/Child,4,Tutankhamun Galleries,Online,100.0,400.0
+GEM0805,2026-10-08,Foreign,Student/Child,2,Tutankhamun Galleries,Card,790.0,1580.0
+GEM0806,2026-10-16,Resident,Student/Child,4,Grand Staircase,Online,400.0,1600.0
+GEM0807,2026-10-09,Foreign,Adult,3,Tutankhamun Galleries,Card,1570.0,4710.0
+GEM0808,2026-10-24,Egyptian,Adult,1,Main Galleries,Online,200.0,200.0
+GEM0809,2026-10-14,Foreign,Adult,5,Tutankhamun Galleries,Online,1570.0,7850.0
+GEM0810,2026-10-24,Egyptian,Adult,4,Tutankhamun Galleries,Mobile Wallet,200.0,800.0
+GEM0811,2026-10-01,Foreign,Adult,3,Main Galleries,Mobile Wallet,1570.0,4710.0
+GEM0812,2026-10-25,Egyptian,Student/Child,2,Grand Staircase,Online,100.0,200.0
+GEM0813,2026-10-03,Resident,Student/Child,4,Tutankhamun Galleries,Online,400.0,1600.0
+GEM0814,2026-10-07,Foreign,Adult,4,Hanging Obelisk,Card,1570.0,6280.0
+GEM0815,2026-10-21,Egyptian,Student/Child,2,Grand Staircase,Card,100.0,200.0
+GEM0816,2026-10-14,Foreign,Student/Child,4,Tutankhamun Galleries,Mobile Wallet,790.0,3160.0
+GEM0817,2026-10-04,Egyptian,Student/Child,3,Children's Museum,Card,100.0,300.0
+GEM0818,2026-10-30,Foreign,Adult,2,Children's Museum,Card,1570.0,3140.0
+GEM0819,2026-10-04,Foreign,Adult,2,Unknown,Online,1570.0,3140.0
+GEM0820,2026-10-01,Foreign,Adult,1,Children's Museum,Card,1570.0,1570.0
+GEM0821,2026-10-29,Foreign,Adult,6,Main Galleries,Card,1570.0,9420.0
+GEM0822,2026-10-31,Foreign,Student/Child,6,Children's Museum,Cash,790.0,4740.0
+GEM0823,2026-10-28,Foreign,Adult,1,Main Galleries,Mobile Wallet,1570.0,1570.0
+GEM0824,2026-10-16,Egyptian,Student/Child,1,Tutankhamun Galleries,Mobile Wallet,100.0,100.0
+GEM0825,2026-10-13,Egyptian,Adult,3,Children's Museum,Card,200.0,600.0
+GEM0826,2026-10-05,Foreign,Adult,4,Grand Staircase,Cash,1570.0,6280.0
+GEM0827,2026-10-28,Egyptian,Adult,6,Hanging Obelisk,Cash,200.0,1200.0
+GEM0828,2026-10-05,Foreign,Adult,4,Grand Staircase,Card,1570.0,6280.0
+GEM0829,2026-10-14,Egyptian,Adult,3,Tutankhamun Galleries,Mobile Wallet,200.0,600.0
+GEM0830,2026-10-07,Egyptian,Adult,3,Children's Museum,Mobile Wallet,200.0,600.0
+GEM0831,2026-10-29,Foreign,Adult,3,Grand Staircase,Card,1570.0,4710.0
+GEM0832,2026-10-14,Foreign,Adult,4,Tutankhamun Galleries,Cash,1570.0,6280.0
+GEM0833,2026-10-31,Resident,Student/Child,2,Main Galleries,Card,400.0,800.0
+GEM0834,2026-10-27,Egyptian,Adult,6,Grand Staircase,Online,200.0,1200.0
+GEM0835,2026-10-15,Foreign,Student/Child,1,Hanging Obelisk,Cash,790.0,790.0
+GEM0836,2026-10-10,Egyptian,Adult,1,Main Galleries,Unknown,200.0,200.0
+GEM0837,2026-10-04,Resident,Adult,2,Grand Staircase,Card,790.0,1580.0
+GEM0838,2026-10-07,Foreign,Adult,3,Tutankhamun Galleries,Mobile Wallet,1570.0,4710.0
+GEM0839,2026-10-14,Egyptian,Student/Child,1,Grand Staircase,Cash,100.0,100.0
+GEM0840,2026-10-28,Foreign,Adult,1,Grand Staircase,Mobile Wallet,1570.0,1570.0
+GEM0841,2026-10-25,Egyptian,Student/Child,2,Hanging Obelisk,Mobile Wallet,100.0,200.0
+GEM0842,2026-10-25,Egyptian,Adult,2,Tutankhamun Galleries,Cash,200.0,400.0
+GEM0843,2026-10-09,Foreign,Adult,2,Main Galleries,Card,1570.0,3140.0
+GEM0844,2026-10-14,Foreign,Adult,2,Children's Museum,Online,1570.0,3140.0
+GEM0845,2026-10-11,Egyptian,Adult,2,Tutankhamun Galleries,Card,200.0,400.0
+GEM0846,2026-10-09,Foreign,Adult,1,Main Galleries,Card,1570.0,1570.0
+GEM0847,2026-10-03,Egyptian,Student/Child,1,Children's Museum,Card,100.0,100.0
+GEM0848,2026-10-26,Foreign,Student/Child,2,Grand Staircase,Card,790.0,1580.0
+GEM0849,2026-10-16,Egyptian,Adult,3,Hanging Obelisk,Mobile Wallet,200.0,600.0
+GEM0850,2026-10-06,Egyptian,Adult,6,Tutankhamun Galleries,Online,200.0,1200.0
+GEM0851,2026-10-12,Egyptian,Student/Child,4,Main Galleries,Cash,100.0,400.0
+GEM0852,2026-10-18,Egyptian,Adult,1,Children's Museum,Cash,200.0,200.0
+GEM0853,2026-10-31,Resident,Adult,2,Tutankhamun Galleries,Cash,790.0,1580.0
+GEM0854,2026-10-06,Foreign,Student/Child,1,Tutankhamun Galleries,Cash,790.0,790.0
+GEM0855,2026-10-04,Egyptian,Adult,2,Grand Staircase,Online,200.0,400.0
+GEM0856,2026-10-03,Foreign,Adult,4,Grand Staircase,Online,1570.0,6280.0
+GEM0857,2026-10-27,Egyptian,Adult,4,Tutankhamun Galleries,Cash,200.0,800.0
+GEM0858,2026-10-23,Foreign,Adult,3,Grand Staircase,Card,1570.0,4710.0
+GEM0859,2026-10-14,Foreign,Adult,2,Children's Museum,Online,1570.0,3140.0
+GEM0860,2026-10-23,Foreign,Adult,1,Main Galleries,Card,1570.0,1570.0
+GEM0861,2026-10-25,Egyptian,Adult,2,Main Galleries,Mobile Wallet,200.0,400.0
+GEM0862,2026-10-24,Resident,Adult,3,Hanging Obelisk,Cash,790.0,2370.0
+GEM0863,2026-10-20,Foreign,Adult,1,Children's Museum,Online,1570.0,1570.0
+GEM0864,2026-10-23,Foreign,Adult,2,Children's Museum,Online,1570.0,3140.0
+GEM0865,2026-10-20,Egyptian,Student/Child,1,Children's Museum,Unknown,100.0,100.0
+GEM0866,2026-10-11,Foreign,Adult,4,Children's Museum,Card,1570.0,6280.0
+GEM0867,2026-10-11,Egyptian,Adult,2,Tutankhamun Galleries,Card,200.0,400.0
+GEM0868,2026-10-10,Egyptian,Student/Child,6,Main Galleries,Online,100.0,600.0
+GEM0869,2026-10-11,Egyptian,Adult,2,Main Galleries,Online,200.0,400.0
+GEM0870,2026-10-26,Egyptian,Adult,3,Tutankhamun Galleries,Online,200.0,600.0
+GEM0871,2026-10-04,Foreign,Adult,2,Tutankhamun Galleries,Cash,1570.0,3140.0
+GEM0872,2026-10-07,Resident,Adult,2,Grand Staircase,Online,790.0,1580.0
+GEM0873,2026-10-04,Egyptian,Student/Child,2,Tutankhamun Galleries,Cash,100.0,200.0
+GEM0874,2026-10-12,Egyptian,Adult,3,Children's Museum,Card,200.0,600.0
+GEM0875,2026-10-05,Foreign,Adult,4,Children's Museum,Card,1570.0,6280.0
+GEM0876,2026-10-24,Foreign,Adult,1,Hanging Obelisk,Cash,1570.0,1570.0
+GEM0877,2026-10-02,Foreign,Adult,4,Grand Staircase,Mobile Wallet,1570.0,6280.0
+GEM0878,2026-10-01,Foreign,Student/Child,6,Tutankhamun Galleries,Online,790.0,4740.0
+GEM0879,2026-10-04,Egyptian,Adult,2,Tutankhamun Galleries,Online,200.0,400.0
+GEM0880,2026-10-30,Foreign,Adult,3,Tutankhamun Galleries,Mobile Wallet,1570.0,4710.0
+GEM0881,2026-10-07,Resident,Student/Child,6,Tutankhamun Galleries,Online,400.0,2400.0
+GEM0882,2026-10-10,Foreign,Adult,1,Tutankhamun Galleries,Online,1570.0,1570.0
+GEM0883,2026-10-14,Egyptian,Adult,3,Hanging Obelisk,Card,200.0,600.0
+GEM0884,2026-10-15,Egyptian,Adult,1,Children's Museum,Online,200.0,200.0
+GEM0885,2026-10-11,Foreign,Adult,2,Main Galleries,Card,1570.0,3140.0
+GEM0886,2026-10-23,Resident,Adult,4,Main Galleries,Online,790.0,3160.0
+GEM0887,2026-10-09,Egyptian,Adult,6,Main Galleries,Card,200.0,1200.0
+GEM0888,2026-10-21,Foreign,Adult,2,Hanging Obelisk,Cash,1570.0,3140.0
+GEM0889,2026-10-17,Egyptian,Adult,1,Grand Staircase,Card,200.0,200.0
+GEM0890,2026-10-25,Egyptian,Adult,3,Hanging Obelisk,Mobile Wallet,200.0,600.0
+GEM0891,2026-10-14,Foreign,Adult,2,Tutankhamun Galleries,Cash,1570.0,3140.0
+GEM0892,2026-10-15,Egyptian,Adult,2,Hanging Obelisk,Card,200.0,400.0
+GEM0893,2026-10-02,Foreign,Adult,2,Main Galleries,Online,1570.0,3140.0
+GEM0894,2026-10-07,Resident,Student/Child,2,Tutankhamun Galleries,Cash,400.0,800.0
+GEM0895,2026-10-31,Foreign,Adult,2,Tutankhamun Galleries,Mobile Wallet,1570.0,3140.0
+GEM0896,2026-10-10,Foreign,Student/Child,1,Unknown,Cash,790.0,790.0
+GEM0897,2026-10-24,Egyptian,Student/Child,1,Grand Staircase,Card,100.0,100.0
+GEM0898,2026-10-11,Foreign,Adult,6,Unknown,Mobile Wallet,1570.0,9420.0
+GEM0899,2026-10-09,Egyptian,Adult,2,Main Galleries,Online,200.0,400.0
+GEM0900,2026-10-28,Egyptian,Student/Child,3,Main Galleries,Card,100.0,300.0
+GEM0901,2026-10-15,Foreign,Student/Child,2,Main Galleries,Cash,790.0,1580.0
+GEM0902,2026-10-03,Foreign,Adult,1,Main Galleries,Card,1570.0,1570.0
+GEM0903,2026-10-20,Foreign,Adult,2,Grand Staircase,Online,1570.0,3140.0
+GEM0904,2026-10-16,Egyptian,Student/Child,2,Children's Museum,Card,100.0,200.0
+GEM0905,2026-10-13,Foreign,Adult,2,Tutankhamun Galleries,Online,1570.0,3140.0
+GEM0906,2026-10-06,Foreign,Adult,2,Children's Museum,Card,1570.0,3140.0
+GEM0907,2026-10-27,Foreign,Adult,1,Main Galleries,Card,1570.0,1570.0
+GEM0908,2026-10-02,Foreign,Adult,1,Main Galleries,Cash,1570.0,1570.0
+GEM0909,2026-10-25,Egyptian,Adult,2,Grand Staircase,Card,200.0,400.0
+GEM0910,2026-10-11,Egyptian,Student/Child,4,Tutankhamun Galleries,Online,100.0,400.0
+GEM0911,2026-10-31,Foreign,Adult,2,Tutankhamun Galleries,Online,1570.0,3140.0
+GEM0912,2026-10-30,Egyptian,Adult,1,Tutankhamun Galleries,Online,200.0,200.0
+GEM0913,2026-10-15,Foreign,Adult,2,Hanging Obelisk,Card,1570.0,3140.0
+GEM0914,2026-10-01,Egyptian,Adult,2,Unknown,Mobile Wallet,200.0,400.0
+GEM0915,2026-10-21,Foreign,Student/Child,1,Main Galleries,Online,790.0,790.0
+GEM0916,2026-10-22,Foreign,Adult,2,Hanging Obelisk,Mobile Wallet,1570.0,3140.0
+GEM0917,2026-10-28,Egyptian,Adult,2,Tutankhamun Galleries,Cash,200.0,400.0
+GEM0918,2026-10-19,Egyptian,Adult,4,Tutankhamun Galleries,Cash,200.0,800.0
+GEM0919,2026-10-08,Foreign,Adult,4,Main Galleries,Card,1570.0,6280.0
+GEM0920,2026-10-29,Foreign,Adult,5,Main Galleries,Online,1570.0,7850.0
+GEM0921,2026-10-24,Foreign,Adult,2,Grand Staircase,Card,1570.0,3140.0
+GEM0922,2026-10-20,Egyptian,Adult,2,Children's Museum,Card,200.0,400.0
+GEM0923,2026-10-25,Egyptian,Adult,4,Main Galleries,Online,200.0,800.0
+GEM0924,2026-10-24,Resident,Adult,4,Grand Staircase,Mobile Wallet,790.0,3160.0
+GEM0925,2026-10-07,Egyptian,Adult,3,Main Galleries,Card,200.0,600.0
+GEM0926,2026-10-22,Foreign,Adult,3,Grand Staircase,Card,1570.0,4710.0
+GEM0927,2026-10-24,Resident,Adult,2,Hanging Obelisk,Mobile Wallet,790.0,1580.0
+GEM0928,2026-10-24,Egyptian,Adult,2,Main Galleries,Card,200.0,400.0
+GEM0929,2026-10-24,Egyptian,Adult,1,Main Galleries,Card,200.0,200.0
+GEM0930,2026-10-31,Foreign,Student/Child,3,Main Galleries,Online,790.0,2370.0
+GEM0931,2026-10-06,Resident,Adult,1,Tutankhamun Galleries,Card,790.0,790.0
+GEM0932,2026-10-09,Foreign,Adult,2,Grand Staircase,Card,1570.0,3140.0
+GEM0933,2026-10-17,Foreign,Student/Child,1,Grand Staircase,Online,790.0,790.0
+GEM0934,2026-10-27,Egyptian,Adult,2,Tutankhamun Galleries,Card,200.0,400.0
+GEM0935,2026-10-13,Foreign,Adult,4,Tutankhamun Galleries,Online,1570.0,6280.0
+GEM0936,2026-10-23,Egyptian,Adult,3,Main Galleries,Cash,200.0,600.0
+GEM0937,2026-10-14,Foreign,Adult,1,Main Galleries,Card,1570.0,1570.0
+GEM0938,2026-10-14,Resident,Adult,2,Tutankhamun Galleries,Online,790.0,1580.0
+GEM0939,2026-10-07,Foreign,Adult,6,Children's Museum,Online,1570.0,9420.0
+GEM0940,2026-10-31,Resident,Student/Child,4,Tutankhamun Galleries,Online,400.0,1600.0
+GEM0941,2026-10-03,Foreign,Adult,5,Tutankhamun Galleries,Cash,1570.0,7850.0
+GEM0942,2026-10-05,Egyptian,Adult,1,Main Galleries,Card,200.0,200.0
+GEM0943,2026-10-05,Egyptian,Adult,1,Grand Staircase,Online,200.0,200.0
+GEM0944,2026-10-26,Egyptian,Adult,2,Grand Staircase,Online,200.0,400.0
+GEM0945,2026-10-07,Egyptian,Adult,1,Hanging Obelisk,Card,200.0,200.0
+GEM0946,2026-10-31,Foreign,Student/Child,3,Tutankhamun Galleries,Card,790.0,2370.0
+GEM0947,2026-10-31,Foreign,Adult,3,Tutankhamun Galleries,Online,1570.0,4710.0
+GEM0948,2026-10-27,Egyptian,Adult,2,Tutankhamun Galleries,Mobile Wallet,200.0,400.0
+GEM0949,2026-10-11,Egyptian,Adult,3,Tutankhamun Galleries,Card,200.0,600.0
+GEM0950,2026-10-22,Foreign,Student/Child,1,Main Galleries,Card,790.0,790.0
+GEM0951,2026-10-05,Egyptian,Adult,1,Hanging Obelisk,Card,200.0,200.0
+GEM0952,2026-10-03,Foreign,Adult,1,Tutankhamun Galleries,Card,1570.0,1570.0
+GEM0953,2026-10-18,Foreign,Adult,4,Hanging Obelisk,Online,1570.0,6280.0
+GEM0954,2026-10-24,Egyptian,Adult,2,Children's Museum,Mobile Wallet,200.0,400.0
+GEM0955,2026-10-10,Foreign,Adult,3,Grand Staircase,Card,1570.0,4710.0
+GEM0956,2026-10-27,Resident,Student/Child,1,Tutankhamun Galleries,Online,400.0,400.0
+GEM0957,2026-10-12,Egyptian,Adult,5,Grand Staircase,Online,200.0,1000.0
+GEM0958,2026-10-28,Egyptian,Adult,2,Hanging Obelisk,Mobile Wallet,200.0,400.0
+GEM0959,2026-10-28,Egyptian,Student/Child,4,Tutankhamun Galleries,Online,100.0,400.0
+GEM0960,2026-10-20,Egyptian,Adult,3,Tutankhamun Galleries,Cash,200.0,600.0
+GEM0961,2026-10-20,Egyptian,Student/Child,2,Hanging Obelisk,Online,100.0,200.0
+GEM0962,2026-10-16,Foreign,Adult,4,Tutankhamun Galleries,Card,1570.0,6280.0
+GEM0963,2026-10-06,Foreign,Adult,2,Main Galleries,Cash,1570.0,3140.0
+GEM0964,2026-10-10,Foreign,Adult,1,Tutankhamun Galleries,Online,1570.0,1570.0
+GEM0965,2026-10-16,Foreign,Adult,1,Children's Museum,Card,1570.0,1570.0
+GEM0966,2026-10-22,Foreign,Adult,4,Children's Museum,Mobile Wallet,1570.0,6280.0
+GEM0967,2026-10-02,Egyptian,Adult,3,Grand Staircase,Card,200.0,600.0
+GEM0968,2026-10-14,Egyptian,Adult,2,Main Galleries,Online,200.0,400.0
+GEM0969,2026-10-06,Foreign,Adult,2,Children's Museum,Card,1570.0,3140.0
+GEM0970,2026-10-17,Foreign,Adult,2,Grand Staircase,Online,1570.0,3140.0
+GEM0971,2026-10-17,Egyptian,Adult,3,Main Galleries,Card,200.0,600.0
+GEM0972,2026-10-04,Egyptian,Adult,3,Main Galleries,Online,200.0,600.0
+GEM0973,2026-10-30,Foreign,Adult,2,Tutankhamun Galleries,Card,1570.0,3140.0
+GEM0974,2026-10-05,Egyptian,Adult,2,Tutankhamun Galleries,Online,200.0,400.0
+GEM0975,2026-10-30,Foreign,Adult,2,Grand Staircase,Online,1570.0,3140.0
+GEM0976,2026-10-10,Foreign,Student/Child,2,Children's Museum,Cash,790.0,1580.0
+GEM0977,2026-10-10,Egyptian,Adult,3,Children's Museum,Card,200.0,600.0
+GEM0978,2026-10-08,Egyptian,Adult,4,Children's Museum,Mobile Wallet,200.0,800.0
+GEM0979,2026-10-13,Egyptian,Adult,2,Main Galleries,Online,200.0,400.0
+GEM0980,2026-10-20,Foreign,Adult,1,Main Galleries,Card,1570.0,1570.0
+GEM0981,2026-10-28,Foreign,Adult,4,Grand Staircase,Cash,1570.0,6280.0
+GEM0982,2026-10-03,Foreign,Student/Child,2,Children's Museum,Online,790.0,1580.0
+GEM0983,2026-10-11,Resident,Adult,2,Main Galleries,Mobile Wallet,790.0,1580.0
+GEM0984,2026-10-20,Foreign,Student/Child,1,Hanging Obelisk,Card,790.0,790.0
+GEM0985,2026-10-26,Foreign,Student/Child,3,Main Galleries,Card,790.0,2370.0
+GEM0986,2026-10-02,Egyptian,Adult,2,Grand Staircase,Cash,200.0,400.0
+GEM0987,2026-10-01,Foreign,Adult,1,Tutankhamun Galleries,Mobile Wallet,1570.0,1570.0
+GEM0988,2026-10-12,Foreign,Adult,1,Children's Museum,Online,1570.0,1570.0
